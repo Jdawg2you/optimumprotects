@@ -110,6 +110,15 @@ a.svc:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(26,23,18,.08)
 .formcard button{width:100%;margin-top:6px;cursor:pointer;font-size:16px;padding:15px}
 .formnote{font-size:12px;color:var(--gray);margin-top:12px;text-align:center}
 
+/* Embedded CRM form (LeadConnector). The iframe brings its own field styling,
+   so the card only supplies the frame, the heading and the disclosure. */
+.ghlwrap{padding:26px 22px}
+.ghlwrap h3{font-size:24px;margin-bottom:6px}
+.ghlwrap .fsub{font-size:14px;color:var(--gray);margin-bottom:14px}
+.ghlwrap iframe{width:100%;border:none;display:block;background:transparent}
+.ghlwrap .formnote{margin-top:10px}
+
+
 .join{background:var(--cream);padding:78px 0}
 .join-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:52px;align-items:center}
 .join h2{font-size:clamp(26px,3vw,40px);margin:12px 0 10px}
