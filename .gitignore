@@ -1,1 +1,3 @@
 .DS_Store
+# Local-only lead-form test harness. Embeds the live GHL form; never publish.
+embed-test.html
