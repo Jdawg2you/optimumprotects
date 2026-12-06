@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Classic Triad plan &mdash; how to use it</title>
-<meta name="description" content="How to use your Classic Triad health plan: precertification, the Cigna PPO network your card rides, TrueScripts prescriptions, the January 2027 administrator change, and who to call. From Jesse Stamm at Optimum.">
+<meta name="description" content="How to use your Classic Triad health plan: getting care approved before it is booked, the Cigna PPO network your card rides, TrueScripts prescriptions, your member portal, and who to call. From Jesse Stamm at Optimum.">
 <link rel="canonical" href="https://optimumprotects.com/triad/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Optimum">
 <meta property="og:url" content="https://optimumprotects.com/triad/">
 <meta property="og:title" content="Your Classic Triad plan &mdash; how to use it">
-<meta property="og:description" content="Precertification, your network, prescriptions, who to call, and the January administrator change.">
+<meta property="og:description" content="Getting care approved, your network, prescriptions, dental, and who to call.">
 <meta property="og:image" content="https://optimumprotects.com/triad/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -35,6 +35,7 @@
   @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){ --bg:#121110; --ink:#F7F1E1; --card:#1B1917; --line:#3A3527; --muted:#B9B2A0; --gold-deep:#D9B86E; } }
   :root[data-theme="dark"]{ --bg:#121110; --ink:#F7F1E1; --card:#1B1917; --line:#3A3527; --muted:#B9B2A0; --gold-deep:#D9B86E; }
   *{box-sizing:border-box}
+    [hidden]{display:none!important}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
   a{color:inherit}
@@ -65,6 +66,21 @@
   .hero-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:18px;padding:1.4rem 1.6rem;box-shadow:0 12px 30px rgba(26,23,18,.06)}
   .hero-card strong{display:block;font-family:var(--ui);letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--gold-deep,#8A6F22);font-size:1rem;margin-bottom:.3rem}
   .hero-card span{color:var(--muted);font-size:.95rem}
+    .onerule{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:18px;box-shadow:0 12px 30px rgba(26,23,18,.06);overflow:hidden}
+    .onerule summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.85rem;padding:1rem 1.15rem}
+    .onerule summary::-webkit-details-marker{display:none}
+    .onerule summary:focus-visible{outline:2px solid var(--gold-deep);outline-offset:-3px;border-radius:14px}
+    .onerule .orbadge{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(201,162,74,.16);color:var(--gold-deep);display:grid;place-items:center}
+    .onerule .orbadge svg{width:18px;height:18px}
+    .onerule .ortxt{flex:1;min-width:0}
+    .onerule .ortxt b{display:block;font-family:var(--ui);font-size:.95rem;font-weight:700;color:var(--ink);line-height:1.3}
+    .onerule .ortxt i{display:block;font-style:normal;font-size:.82rem;color:var(--muted);margin-top:.12rem}
+    .onerule .orchev{flex:none;color:var(--gold-deep);transition:transform .25s ease}
+    .onerule .orchev svg{width:16px;height:16px;display:block}
+    .onerule[open] .orchev{transform:rotate(180deg)}
+    .onerule .orbody{padding:.95rem 1.15rem 1.15rem;border-top:1px solid var(--line)}
+    .onerule .orbody p{color:var(--muted);font-size:.92rem;margin:0 0 .6rem}
+    .onerule .orbody p:last-child{margin-bottom:0}
   .heroside{display:flex;flex-direction:column}
   .stories{display:block;margin-top:.9rem;background:var(--sage-deep);color:#F1F5EE;border-radius:18px;padding:1.1rem 1.3rem;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
   .stories::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:rgba(201,162,74,.18);right:-60px;top:-70px}
@@ -165,6 +181,9 @@
   .service h2,.service .kicker{color:#FFFFFF}
   .service .kicker{letter-spacing:.2em}
   .service .lead{color:#DCE5D7}
+    .service .card{background:#fff;border-color:#d7e2d1;color:var(--ink)}
+    .service .card h3{color:var(--ink)}
+    .service .card p,.service .card li{color:var(--muted)}
   .svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem;margin-top:1.75rem;align-items:stretch}
   .svc{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1.3rem 1.5rem;display:flex;flex-direction:column}
   .svc-lab{font-family:var(--ui);font-weight:600;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-soft)}
@@ -278,8 +297,8 @@
   .rok{display:none;margin-top:1.1rem;background:var(--sage);border:1px solid #d7e2d1;border-left:5px solid var(--sage-deep);border-radius:14px;padding:1.1rem 1.3rem;color:var(--sage-deep);font-family:var(--ui);font-weight:600;font-size:.95rem}
   @media(max-width:620px){.rform{grid-template-columns:1fr}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://optimumprotects.com/triad/#webpage","url":"https://optimumprotects.com/triad/","name":"Your Classic Triad plan — how to use it","inLanguage":"en-US","description":"How to use your Classic Triad health plan: precertification, the Cigna PPO network, TrueScripts prescriptions, the January 2027 administrator change, and who to call.","isPartOf":{"@type":"WebSite","name":"Optimum","url":"https://optimumprotects.com/"},"publisher":{"@type":"Organization","name":"Wealth Builders Group LLC, dba Optimum","url":"https://optimumprotects.com/"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://optimumprotects.com/triad/#faq","inLanguage":"en-US","mainEntity":[{"@type":"Question","name":"Is Classic Triad a Cigna plan?","acceptedAnswer":{"@type":"Answer","text":"No. Classic Triad is a self-insured group health plan, and Cigna is the provider network the plan uses — the Cigna logo on your card tells a doctor's office which network to bill, the way a Visa logo does. Cigna is not the insurer. When you call a doctor's office, ask whether they take the Cigna PPO network rather than describing it as a Cigna plan."}},{"@type":"Question","name":"Do I need precertification on my Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it is the one rule that matters most. Imaging such as CT, PET and MRI scans requires precertification. Failure to obtain precertification results in a 50% benefit reduction, up to a $2,500 maximum — so a scan nobody called about can cost you thousands. Have the ordering office call the number on your ID card before the appointment, every time."}},{"@type":"Question","name":"Who administers my Classic Triad plan in 2027?","acceptedAnswer":{"@type":"Answer","text":"The plan's administrator changes from Acuity to Securest Benefits on 1 January 2027, for every existing member. You will receive new ID cards. Securest signs in without a password — you enter your email address and they email you a code — and you must use the same email address you enrolled with. From January, the number on your new card is the one to call."}},{"@type":"Question","name":"What does the deductible on the Triad 7350 Value actually mean?","acceptedAnswer":{"@type":"Answer","text":"It is embedded, which means the most any one person in your household can be asked to meet is the individual deductible — the family figure is an aggregate, not a hurdle each person has to clear alone. On the 7350 Value the deductible is also the out-of-pocket maximum, copays and prescription costs both count toward it, and once it is met the plan stops charging copays."}},{"@type":"Question","name":"When does my Triad deductible reset?","acceptedAnswer":{"@type":"Answer","text":"1 January, every year, no matter when your coverage started. A plan that began on 1 December resets a month later. Plan any elective care you were going to pay toward the deductible with that date in mind."}},{"@type":"Question","name":"Where do I fill prescriptions on a Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Your pharmacy benefit runs through TrueScripts. Specialty drugs require prior authorization — call TrueScripts on 844-257-1955. One thing that surprises people: manufacturer copay coupons stop working once the plan is in force, because those coupons only apply when your plan does not cover the drug."}},{"@type":"Question","name":"Is maternity covered on Classic Triad?","acceptedAnswer":{"@type":"Answer","text":"Maternity is covered for a spouse on the plan. It is not covered for a child dependent. If that matters for your household, talk to me before you need the answer."}},{"@type":"Question","name":"Can I add dental to my Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Yes, two ways. Sparkle Care is the dental plan that attaches to the Triad enrollment — it runs on the Cigna network with DenteMax behind it, and has no waiting periods. A ManhattanLife DVH Select plan is a separate individual policy you can take instead, and it is not tied to your Triad enrollment. Which one suits you depends on your dentist and your state."}},{"@type":"Question","name":"Does a hospital indemnity plan pay for same-day outpatient surgery?","acceptedAnswer":{"@type":"Answer","text":"No. Hospital Indemnity Select pays on a hospital confinement, including an observation stay, but it does not pay for same-day outpatient surgery where you go home the same afternoon. The Out-of-Pocket Protection plan's optional outpatient surgery benefit is the piece that covers that, up to twice a year."}},{"@type":"Question","name":"Who do I call about a Classic Triad claim?","acceptedAnswer":{"@type":"Answer","text":"The number on your ID card is always the authority, and it changes in January 2027 when Securest Benefits takes over administration. For prescriptions, call TrueScripts on 844-257-1955. For anything that is not getting resolved, call or text Jesse Stamm at Optimum on 443-895-1832."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://optimumprotects.com/triad/#webpage","url":"https://optimumprotects.com/triad/","name":"Your Classic Triad plan — how to use it","inLanguage":"en-US","description":"How to use your Classic Triad health plan: getting care approved before it is booked, the Cigna PPO network, TrueScripts prescriptions, your member portal, and who to call.","isPartOf":{"@type":"WebSite","name":"Optimum","url":"https://optimumprotects.com/"},"publisher":{"@type":"Organization","name":"Wealth Builders Group LLC, dba Optimum","url":"https://optimumprotects.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://optimumprotects.com/triad/#faq","inLanguage":"en-US","mainEntity":[{"@type":"Question","name":"Is Classic Triad a Cigna plan?","acceptedAnswer":{"@type":"Answer","text":"No. Classic Triad is a self-insured group health plan, and Cigna is the provider network the plan uses — the Cigna logo on your card tells a doctor's office which network to bill, the way a Visa logo does. Cigna is not the insurer. When you call a doctor's office, ask whether they take the Cigna PPO network rather than describing it as a Cigna plan."}},{"@type":"Question","name":"Do I have to get a scan or surgery approved before it is booked?","acceptedAnswer":{"@type":"Answer","text":"Yes, and it is the one rule that matters most on this plan. Before a CT, PET or MRI scan, or a planned surgery or hospital stay, the doctor's office has to call the number on your ID card and get it approved first. If it goes ahead without that approval the plan pays 50% less, up to $2,500 out of your own pocket. Ask the office directly whether the approval has come through before you let anything be scheduled. Your plan documents call this precertification or prior authorization."}},{"@type":"Question","name":"Who administers my Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Securest Benefits administers the plan — they process claims, confirm eligibility and answer member calls, and their portal is where your ID card and plan documents live. Signing in is passwordless: you enter your email address and they email you a code. Use the same email address you enrolled with, or it will not find your record."}},{"@type":"Question","name":"What does the deductible on the Triad 7350 Value actually mean?","acceptedAnswer":{"@type":"Answer","text":"It is embedded, which means the most any one person in your household can be asked to meet is the individual deductible — the family figure is an aggregate, not a hurdle each person has to clear alone. On the 7350 Value the deductible is also the out-of-pocket maximum, copays and prescription costs both count toward it, and once it is met the plan stops charging copays."}},{"@type":"Question","name":"When does my Triad deductible reset?","acceptedAnswer":{"@type":"Answer","text":"1 January, every year, no matter when your coverage started. A plan that began on 1 December resets a month later. Plan any elective care you were going to pay toward the deductible with that date in mind."}},{"@type":"Question","name":"Where do I fill prescriptions on a Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Your pharmacy benefit runs through TrueScripts. Specialty drugs require prior authorization — call TrueScripts on 844-257-1955. One thing that surprises people: manufacturer copay coupons stop working once the plan is in force, because those coupons only apply when your plan does not cover the drug."}},{"@type":"Question","name":"Is maternity covered on Classic Triad?","acceptedAnswer":{"@type":"Answer","text":"Maternity is covered for a spouse on the plan. It is not covered for a child dependent. If that matters for your household, talk to me before you need the answer."}},{"@type":"Question","name":"Can I add dental to my Classic Triad plan?","acceptedAnswer":{"@type":"Answer","text":"Yes, two ways. Sparkle Care is the dental plan that attaches to the Triad enrollment — it runs on the Cigna network with DenteMax behind it, and has no waiting periods. A ManhattanLife DVH Select plan is a separate individual policy you can take instead, and it is not tied to your Triad enrollment. Which one suits you depends on your dentist and your state."}},{"@type":"Question","name":"Does a hospital indemnity plan pay for same-day outpatient surgery?","acceptedAnswer":{"@type":"Answer","text":"No. Hospital Indemnity Select pays on a hospital confinement, including an observation stay, but it does not pay for same-day outpatient surgery where you go home the same afternoon. The Out-of-Pocket Protection plan's optional outpatient surgery benefit is the piece that covers that, up to twice a year."}},{"@type":"Question","name":"Who do I call about a Classic Triad claim?","acceptedAnswer":{"@type":"Answer","text":"The number on your ID card is always the authority. Claims, eligibility and benefit questions go to Securest Benefits, your plan administrator. For prescriptions, call TrueScripts on 844-257-1955. For anything that is not getting resolved, call or text Jesse Stamm at Optimum on 443-895-1832."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://optimumprotects.com/triad/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://optimumprotects.com/"},{"@type":"ListItem","position":2,"name":"Using your Classic Triad plan","item":"https://optimumprotects.com/triad/"}]}</script>
 </head>
 <body>
@@ -305,17 +324,23 @@
         <p>Your plan is <b>Classic Triad</b>, a self-insured group health plan that runs through your own business. The <b>Cigna</b> logo on your card is the <b>network</b> &mdash; the list of doctors and hospitals the plan uses. This page is everything you need to actually use the coverage: the one rule that keeps a big bill off you, where your prescriptions go, and who to call. Bookmark it.</p>
       </div>
       <div class="heroside">
-      <div class="hero-card">
-        <strong>The one rule</strong>
-        <span>Before advanced imaging &mdash; a CT, PET or MRI scan &mdash; and before a planned hospital stay or surgery, the ordering office has to call for <b>precertification</b> first. The number is on your ID card.</span>
-        <span style="margin-top:.5rem"><b>Skip it and the plan pays 50% less</b>, up to $2,500 out of your pocket, on care it would otherwise have covered. It is the single most expensive thing to forget.</span>
-        <span style="margin-top:.5rem">Not sure whether something needs it? Call or text me first &mdash; <a href="tel:+14438951832" style="color:var(--gold-deep);font-weight:600">443-895-1832</a>. It costs nothing to ask.</span>
-      </div>
+      <details class="onerule">
+        <summary>
+          <span class="orbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg></span>
+          <span class="ortxt"><b>Read this before you book anything major</b><i>A scan, surgery or a hospital stay &mdash; one step first</i></span>
+          <span class="orchev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="orbody">
+          <p>If a doctor wants to send you for a scan &mdash; a CT, PET or MRI &mdash; or book you in for surgery or a hospital stay, <b>someone has to call and get it approved before it's scheduled</b>. The doctor's office makes that call, using the number on your ID card.</p>
+          <p>So ask them, every time: <b>"have you got the approval yet?"</b> If it goes ahead without one, <b>the plan pays 50% less</b> &mdash; up to $2,500 out of your pocket on care it would otherwise have covered.</p>
+          <p>Not sure whether something needs approving? Call or text me first &mdash; <a href="tel:+14438951832" style="color:var(--gold-deep);font-weight:600">443-895-1832</a>. It costs nothing to ask.</p>
+        </div>
+      </details>
         <div class="stories" style="cursor:default">
-        <span class="lab">Changing 1 January 2027</span>
-        <strong>New cards, new administrator</strong>
-        <span class="sub">Your plan moves from Acuity to <b>Securest Benefits</b> on 1 January, and every member gets a new ID card. When it arrives, throw the old one away and use the new numbers. Details below.</span>
-        <span class="go"><a href="#admin" style="color:inherit">What changes <i>&rarr;</i></a></span>
+        <span class="lab">Your coverage starts 1 January</span>
+        <strong>Set up your member portal</strong>
+        <span class="sub">Your plan is administered by <b>Securest Benefits</b>. Your ID card and plan documents live in their portal, and signing in takes about a minute &mdash; there's no password to create.</span>
+        <span class="go"><a href="#admin" style="color:inherit">How to sign in <i>&rarr;</i></a></span>
       </div>
       </div>
     </div>
@@ -325,7 +350,7 @@
 <nav class="jump" aria-label="Sections">
   <div class="jumpwrap">
   <div class="wrap" id="jumpscroll">
-    <a href="#start">Start here</a><a href="#how">How it works</a><a href="#admin">January change</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#dental">Dental</a><a href="#extras">Extra coverage</a><a href="#call">Who to call</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
+    <a href="#start">Start here</a><a href="#how">How it works</a><a href="#admin">Your portal</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#amaze">Virtual care</a><a href="#dental">Dental</a><a href="#extras">Extra coverage</a><a href="#call">Who to call</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
   </div>
   <div class="jumphint" id="jumphint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></div>
   </div>
@@ -345,12 +370,12 @@
   <ol class="steps" id="steps">
     <li class="step" data-key="card">
       <button class="box" aria-label="Mark done"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></button>
-      <div><h3>Photograph your ID card, front and back</h3><p>Keep it in your phone where you can find it in a waiting room. Every number that matters is on it: precertification, member services, and the code a doctor's office needs to bill. <b>Your card is always the authority</b> &mdash; over this page, and over anything you remember being told.</p></div>
+      <div><h3>Photograph your ID card, front and back</h3><p>Keep it in your phone where you can find it in a waiting room. Every number that matters is on it: approvals, member services, and the code a doctor's office needs to bill. <b>Your card is always the authority</b> &mdash; over this page, and over anything you remember being told.</p></div>
       <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20I%20can%27t%20find%20my%20Triad%20ID%20card.">Can't find it?</a>
     </li>
     <li class="step" data-key="precert">
       <button class="box" aria-label="Mark done"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></button>
-      <div><h3>Save the precertification number</h3><p>Save it in your contacts as <b>"my plan &mdash; approvals"</b>. The day a doctor says the words "let's get an MRI," you want that number without hunting for it. A scan nobody called about is a 50% benefit reduction, up to $2,500.</p></div>
+      <div><h3>Save the approvals number from your card</h3><p>Put it in your contacts as <b>"my plan &mdash; approvals"</b>. The day a doctor says "let's get an MRI," you want that number without hunting for it &mdash; and you want to be the one who asks whether the call has been made. A scan nobody checked on costs you half the benefit, up to $2,500.</p><p class="dhint" style="margin:.6rem 0 0">Your plan documents call this <b>precertification</b> or <b>prior authorization</b>. Same thing: get it approved before it's ordered.</p></div>
     </li>
     <li class="step" data-key="rx">
       <button class="box" aria-label="Mark done"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></button>
@@ -380,43 +405,41 @@
       <p><strong>Pre-existing conditions are covered from day one.</strong> Once underwriting approved you, the plan accepted that risk. There is no separate waiting period for a condition you already had.</p>
       <details class="expand">
         <summary>Your plan's benefit summary &mdash; where to find your own numbers</summary>
-        <p>This page is written around the <b>Triad 7350 Value</b>, which is the plan most of my clients are on. If you are on a different Classic Triad level &mdash; one of the HSA plans, or another Major Medical level &mdash; <b>everything on this page still applies to you</b>: same network, same precertification rule, same pharmacy benefit, same January reset, same administrator change.</p>
+        <p>This page is written around the <b>Triad 7350 Value</b>, which is the plan most of my clients are on. If you are on a different Classic Triad level &mdash; one of the HSA plans, or another Major Medical level &mdash; <b>everything on this page still applies to you</b>: same network, same approval rule, same pharmacy benefit, same January reset, same administrator.</p>
         <p>What differs is the plan levels themselves: your deductible, your out-of-pocket maximum and your copay amounts. Open the summary that matches the plan name on your ID card.</p>
-        <p><b>Major Medical:</b> <a href="plans/triad-1000-2026.pdf" target="_blank" rel="noopener">1000</a> &middot; <a href="plans/triad-1500-2026.pdf" target="_blank" rel="noopener">1500</a> &middot; <a href="plans/triad-2500-2026.pdf" target="_blank" rel="noopener">2500</a> &middot; <a href="plans/triad-3500-2026.pdf" target="_blank" rel="noopener">3500</a> &middot; <a href="plans/triad-5000-2026.pdf" target="_blank" rel="noopener">5000</a> &middot; <a href="plans/triad-7350-value-2026.pdf" target="_blank" rel="noopener">7350 Value</a></p>
-        <p><b>HSA plans:</b> <a href="plans/triad-3500-hsa-2026.pdf" target="_blank" rel="noopener">3500 HSA</a> &middot; <a href="plans/triad-5000-hsa-2026.pdf" target="_blank" rel="noopener">5000 HSA</a></p>
-        <p class="dhint" style="margin:.7rem 0 0">These are the summaries for the <b>2026 plan year</b>. Updated ones come with your new cards in January, and I'll post them here when they do. If you can't tell which plan is yours, <a href="sms:+14438951832?body=Hi%20Jesse%2C%20which%20Triad%20plan%20am%20I%20on%3F">text me</a> and I'll tell you.</p>
+        <p>Your own benefit summary is in your <a href="#admin">member portal</a>, alongside your ID card &mdash; download it in your first week so you know your numbers before you need them.</p>
+        <p class="dhint" style="margin:.7rem 0 0">Can't find it, or not sure which plan you're on? <a href="sms:+14438951832?body=Hi%20Jesse%2C%20can%20you%20send%20me%20my%20Triad%20benefit%20summary%3F">Text me</a> and I'll send you the summary for your exact plan the same day.</p>
       </details>
     </div>
   </div>
   <p style="margin-top:1.5rem;color:var(--muted);font-size:.95rem"><b>A note on maternity:</b> it is covered for a spouse on the plan, but not for a child dependent. If that is relevant to your household, talk to me now rather than later.</p>
-  <p style="margin-top:.9rem;color:var(--muted);font-size:.95rem">Chemotherapy and radiation are covered under the plan's outpatient treatment benefits. If you are facing something significant, call me before the first appointment and we'll make sure the precertification is done properly.</p>
+  <p style="margin-top:.9rem;color:var(--muted);font-size:.95rem">Chemotherapy and radiation are covered under the plan's outpatient treatment benefits. If you are facing something significant, call me before the first appointment and we'll make sure the approvals are done properly.</p>
 </section>
 
 <section id="admin" class="tint">
-  <div class="kicker">Changing 1 January 2027</div>
-  <h2>Your plan administrator changes in January.</h2>
-  <p class="lead">This affects <b>every</b> Classic Triad member, not just new ones. Nothing about your benefits changes &mdash; same plan, same network, same doctors. What changes is the company that processes your claims and answers your calls.</p>
+  <div class="kicker">Getting set up</div>
+  <h2>Your member portal and ID card.</h2>
+  <p class="lead">Your plan is administered by <b>Securest Benefits</b>. They are the people who process your claims, confirm your eligibility and answer the phone &mdash; and their portal is where your ID card and plan documents live. Set this up in your first week and everything afterwards is easier.</p>
   <div class="grid2">
     <div class="card">
-      <h3>What's actually changing</h3>
-      <ul>
-        <li><b>Acuity</b> hands over to <b>Securest Benefits</b> on <b>1 January 2027</b></li>
-        <li><b>You get a new ID card.</b> When it arrives, destroy the old one &mdash; the numbers on it stop being the right numbers</li>
-        <li>Your benefits, deductible, network and pharmacy benefit are <b>unchanged</b></li>
-        <li>Securest has been running new members since June 2026, so this is not a cold start</li>
-      </ul>
+      <h3>Signing in</h3>
+      <p>Securest uses <b>passwordless sign-in</b>. You type your email address, they email you a code, you type the code in. Nothing to create, nothing to forget.</p>
+      <div class="say">Use the same email address you enrolled with.<small>A different address won't find your record. If you're not sure which one you used, text me and I'll check it against your application.</small></div>
     </div>
     <div class="card">
-      <h3>Signing in to the new portal</h3>
-      <p>Securest uses <b>passwordless sign-in</b>. You type your email address, they email you a code, you type the code in. There is no password to create and none to forget.</p>
-      <div class="say">Use the same email address you enrolled with.<small>If you sign in with a different address it won't find you. If you're not sure which one you used, text me and I'll check.</small></div>
+      <h3>The first things to do in there</h3>
+      <ul>
+        <li><b>Save your digital ID card to your phone.</b> Every number that matters is on it &mdash; approvals, member services, and what a doctor's office needs in order to bill</li>
+        <li>Download your <b>benefit summary</b>, so you know your own deductible and copays</li>
+        <li>Check your <b>dependents</b> are all listed correctly, before anyone needs care</li>
+      </ul>
     </div>
   </div>
   <div class="rule">
-    <strong>Through 31 December 2026.</strong> Until the handover, Acuity is still your administrator &mdash; the member services number printed on your current card. <b>From 1 January, use the number on your new card instead.</b> If the new card hasn't reached you and you need help, call me and I'll get you to the right place rather than leaving you on hold.
+    <strong>If your card hasn't arrived and you need care.</strong> Don't put off something that matters. Call or text me and I'll get the office what it needs &mdash; it's a short call for me and a long hold for you.
     <div class="btns" style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem">
       <a class="btn" href="tel:+14438951832">Call Jesse: 443-895-1832</a>
-      <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20a%20question%20about%20the%20January%20administrator%20change.">Text me</a>
+      <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20I%20need%20help%20getting%20into%20my%20member%20portal.">Text me</a>
     </div>
   </div>
 </section>
@@ -468,6 +491,35 @@
       <p>On the 7350 Value, what you pay for drugs counts toward your deductible &mdash; and once the deductible is met, the plan stops charging copays altogether.</p>
     </div>
   </div>
+</section>
+
+<section id="amaze" class="tint">
+  <div class="kicker">Optional add-on</div>
+  <h2>Virtual care, if you added it.</h2>
+  <p class="lead">Some people add <b>Amaze</b> alongside their medical plan. It's a concierge virtual care service &mdash; a medical team you can reach by call, video or message without an appointment, a waiting room, or a fee at the end of the visit. <b>It isn't insurance</b>, and it doesn't replace your Triad plan. It sits next to it.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>The way they put it</h3>
+      <div class="say">"Major medical is for major things. Amaze is for everyday care."<small>That's the honest division of labour. Your Triad plan is there for a hospital stay or a serious diagnosis; this is for the Tuesday-night sore throat.</small></div>
+      <ul>
+        <li>Call, video or message a real clinician, any hour, any day</li>
+        <li>No appointment needed, and no fee per visit</li>
+        <li>One price covers the household, not per person</li>
+        <li>Everyday care, ongoing conditions, mental health &mdash; and they can send a prescription to your pharmacy</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Medications through RxValet</h3>
+      <p>The membership includes the <b>RxValet</b> platform, which carries <b>about 1,100 medications at no cost</b>.</p>
+      <p><b>Check yours before you count on it.</b> There's no public list, so don't assume a particular prescription is on it &mdash; one call settles it. Amaze member support is <a href="tel:+17205756614">(720) 575-6614</a>, or ask me and I'll find out for you.</p>
+      <div class="btns">
+        <a class="btn" href="https://optimumprotects.com/amaze.html" target="_blank" rel="noopener">What's included</a>
+        <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20is%20my%20medication%20on%20the%20Amaze%20list%3F">Ask me about a medication</a>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:1.4rem;color:var(--muted);font-size:.95rem">Using a virtual visit instead of urgent care also keeps money off your deductible &mdash; which, on the 7350 Value, is money you'd otherwise be paying yourself. One thing it can't do is anything needing hands, imaging or a lab: for chest pain, trouble breathing or a serious injury, go to the ER and let me deal with the billing afterwards.</p>
+  <p style="margin-top:.9rem;color:var(--muted);font-size:.95rem">Don't have it and want it? <a href="sms:+14438951832?body=Hi%20Jesse%2C%20tell%20me%20about%20adding%20Amaze.">Text me</a> &mdash; it's a separate membership, so it can start whenever you like.</p>
 </section>
 
 <section id="dental" class="sage">
@@ -564,7 +616,6 @@
     <label class="pick"><input type="checkbox" data-extra="his"><span><b>Hospital Indemnity Select</b><small>A lump sum when you're admitted to hospital</small></span></label>
     <label class="pick"><input type="checkbox" data-extra="oop"><span><b>Out-of-Pocket Protection</b><small>Admission, daily stay, office visits &mdash; the Gap plan</small></span></label>
     <label class="pick"><input type="checkbox" data-extra="acc"><span><b>24-Hour Accident</b><small>Reimburses what an accident actually costs you</small></span></label>
-    <label class="pick"><input type="checkbox" data-extra="amz" data-noclaim><span><b>Amaze virtual care</b><small>A clinician in your pocket, any hour</small></span></label>
   </div>
   <p class="dhint" id="xnone">Not sure what you have? <a href="sms:+14438951832?body=Hi%20Jesse%2C%20a%20question%20about%20my%20extra%20coverage.">Text me</a> and I'll read it off your file in a minute.</p>
 
@@ -639,32 +690,9 @@
     </div>
   </div>
 
-  <div class="xpanel" data-xp="amz" hidden>
-    <span class="xtag">Your membership</span>
-    <h3>Amaze virtual care</h3>
-    <p class="lead">A membership, not insurance &mdash; and that distinction matters. It does not pay bills and it does not replace your Triad plan. What it does is put a clinician in reach without an appointment, which is often the cheaper and faster answer.</p>
-    <div class="grid2">
-      <div class="card">
-        <h3>When to reach for it first</h3>
-        <ul>
-          <li>Something has come up at 9pm and you're deciding between waiting and urgent care</li>
-          <li>A routine question, a prescription refill, or a follow-up that doesn't need a room</li>
-          <li>You want a second opinion before agreeing to a procedure</li>
-        </ul>
-        <p>Using it instead of an urgent care visit keeps money off your deductible &mdash; which, on the 7350 Value, is money you'd be paying yourself.</p>
-      </div>
-      <div class="card">
-        <h3>When it isn't the answer</h3>
-        <p>Anything that needs hands, imaging or a lab. Chest pain, trouble breathing, a serious injury &mdash; go to the ER, and let me deal with the billing afterwards.</p>
-        <p>And remember the precertification rule still applies to whatever happens next: if a virtual visit leads to a scan or a procedure, somebody still has to call for approval first.</p>
-        <div class="btns"><a class="btn ghost" href="https://optimumprotects.com/amaze.html" target="_blank" rel="noopener">What's included</a></div>
-      </div>
-    </div>
-  </div>
-
   <div class="xpanel" id="xclaim" hidden>
     <div class="rule">
-      <strong>For the three ManhattanLife policies, this is the part that matters.</strong> These policies pay <b>you</b> &mdash; but only when you file a claim. Nothing arrives automatically, and the hospital will not do it for you.
+      <strong>However many you ticked, this is the part that matters.</strong> These policies pay <b>you</b> &mdash; but only when you file a claim. Nothing arrives automatically, and the hospital will not do it for you.
     </div>
     <div class="grid2" style="margin-top:1.5rem">
       <div class="card">
@@ -692,12 +720,13 @@
 <section id="call" class="tint">
   <div class="kicker">Who to call</div>
   <h2>Who to call.</h2>
-  <p class="lead">Your ID card is the authority on every number here &mdash; and it changes in January. Use the card first; use this page when the card isn't in front of you.</p>
+  <p class="lead">Your ID card is the authority on every number here. Use the card first; use this page when the card isn't in front of you.</p>
   <div class="vendors">
-    <div class="vendor goldchip"><div><div class="use">Approvals — before imaging or surgery</div><h3>Precertification</h3><span class="plain">The number on your ID card</span><small>The ordering doctor's office makes this call, not you — but it is your bill if nobody does. Ask them to confirm they've done it before the appointment.</small><a class="jumpto" href="#admin">New card in January ↑</a></div><div class="qr" data-qr="https://optimumprotects.com/triad/#admin"></div></div>
-    <div class="vendor tealchip"><div><div class="use">Claims &amp; member services</div><h3>Your plan administrator</h3><span class="plain">The number on your ID card</span><small>Acuity through 31 December 2026, then Securest Benefits from 1 January 2027. New cards go out for the change — use the newest card you have.</small><a class="jumpto" href="#admin">What's changing ↑</a></div><div class="qr" data-qr="https://optimumprotects.com/triad/#admin"></div></div>
+    <div class="vendor goldchip"><div><div class="use">Approvals — before a scan or surgery</div><h3>Getting care approved</h3><span class="plain">The number on your ID card</span><small>The doctor's office makes the call, not you — but it's your bill if nobody does. Ask them to confirm before anything is booked. Your documents call it precertification.</small><a class="jumpto" href="#admin">Where your card lives ↑</a></div><div class="qr" data-qr="https://optimumprotects.com/triad/#admin"></div></div>
+    <div class="vendor tealchip"><div><div class="use">Claims &amp; member services</div><h3>Securest Benefits</h3><span class="plain">The number on your ID card</span><small>Your plan administrator — claims, eligibility and benefit questions. Sign in to their portal with the email address you enrolled with.</small><a class="jumpto" href="#admin">How to sign in ↑</a></div><div class="qr" data-qr="https://optimumprotects.com/triad/#admin"></div></div>
     <div class="vendor"><div><div class="use">Prescriptions</div><h3>TrueScripts</h3><a href="tel:+18442571955">844-257-1955</a><br><a href="https://www.truescripts.com/" target="_blank" rel="noopener">truescripts.com</a><small>Coverage, cost, prior authorization for specialty drugs, and any pharmacy that turns you away.</small><a class="jumpto" href="#rx">How to use it: Prescriptions ↑</a></div><div class="qr" data-qr="tel:+18442571955"></div></div>
     <div class="vendor"><div><div class="use">Doctors &amp; hospitals</div><h3>Cigna PPO network</h3><a href="https://hcpdirectory.cigna.com/web/public/consumer/directory/search" target="_blank" rel="noopener">Provider search</a><small>The network your card rides. Ask an office "do you take the Cigna PPO network?" — not "do you take Cigna insurance."</small><a class="jumpto" href="#doctor">How to use it: Find a doctor ↑</a></div><div class="qr" data-qr="https://hcpdirectory.cigna.com/web/public/consumer/directory/search"></div></div>
+    <div class="vendor"><div><div class="use">Everyday care — if you added it</div><h3>Amaze</h3><a href="tel:+17205756614">(720) 575-6614</a><br><a href="https://optimumprotects.com/amaze.html" target="_blank" rel="noopener">What's included</a><small>Concierge virtual care, not insurance. Member support can confirm whether a medication is on the RxValet no-cost list.</small><a class="jumpto" href="#amaze">How to use it: Virtual care ↑</a></div><div class="qr" data-qr="tel:+17205756614"></div></div>
     <div class="vendor sagechip" data-dental="ml"><div><div class="use">Dental, vision &amp; hearing</div><h3>ManhattanLife</h3><a href="tel:+18006699030">1-800-669-9030</a><br><a href="https://manhattanlife.solutionssimplified.com/" target="_blank" rel="noopener">Find a dentist</a><small>DVH Select on the Careington network — Careington 800-290-0523. ID cards and claims at clients.manhattanlife.com.</small><a class="jumpto" href="#dental">How to use it: Dental ↑</a></div><div class="qr" data-qr="https://manhattanlife.solutionssimplified.com/"></div></div>
     <div class="vendor sagechip" data-dental="hum" hidden><div><div class="use">Dental</div><h3>Sparkle Care</h3><span class="plain">The number on your dental card</span><small>Runs on the Cigna dental network with DenteMax behind it. No waiting periods. Search by practice name, not address.</small><a class="jumpto" href="#dental">How to use it: Dental ↑</a></div><div class="qr" data-qr="https://optimumprotects.com/triad/#dental"></div></div>
     <div class="vendor goldchip"><div><div class="use">Anything that isn't getting solved</div><h3>Jesse Stamm — Optimum</h3><a href="tel:+14438951832">443-895-1832</a><br><a href="sms:+14438951832">Text me</a><small>A bill that looks wrong, a claim that stalled, a denial, a doctor who says they don't take it. This is what I'm for, and it costs you nothing.</small><a class="jumpto" href="#jesse">Save my contact ↑</a></div><div class="qr" data-qr="tel:+14438951832"></div></div>
@@ -768,13 +797,13 @@
       <a class="big" href="tel:+14438951832">443-895-1832</a>
       <div class="actions">
         <a class="btn" href="sms:+14438951832">Text Jesse</a>
-        <a class="btn ghost" href="mailto:wealthbuildersgroupllc@gmail.com">Email Jesse</a>
+        <a class="btn ghost" href="mailto:jesse@optimumprotects.com">Email Jesse</a>
         <a class="btn ghost" href="jesse-stamm.vcf" download="Jesse-Stamm-Optimum.vcf">Save my contact</a>
         <a class="btn ghost" href="https://optimumprotects.com/#quote" target="_blank" rel="noopener">Book a call</a>
       </div>
     </div>
     <div class="vcard">
-      <div><strong>Jesse Stamm</strong><span>President, Optimum</span><span>Health | Life | Retirement</span><span>wealthbuildersgroupllc@gmail.com</span><span>optimumprotects.com</span><span style="margin-top:.5rem;color:var(--gold)">Scan to save my card</span></div>
+      <div><strong>Jesse Stamm</strong><span>President, Optimum</span><span>Health | Life | Retirement</span><span>jesse@optimumprotects.com</span><span>optimumprotects.com</span><span style="margin-top:.5rem;color:var(--gold)">Scan to save my card</span></div>
       <div class="qr" id="vcardqr"></div>
     </div>
   </div>
@@ -782,7 +811,7 @@
 
 <footer>
   <div class="wrap">
-    Wealth Builders Group LLC, dba Optimum, is a licensed insurance agency. This page is a plain-language guide, not a contract; your plan documents govern. Classic Triad is a self-insured group health plan established through the member's own business and administered by a third-party administrator; it is not state-filed major medical insurance. <b>Cigna is the provider network the plan uses and is not the insurer of this plan.</b> TrueScripts administers the pharmacy benefit. The plan's administrator changes from Acuity to Securest Benefits on 1 January 2027. ManhattanLife DVH Select, Hospital Indemnity Select, Out-of-Pocket Protection and 24-Hour Accident are separate individual insurance policies underwritten by ManhattanLife; Sparkle Care dental and Amaze are separate from your medical plan, and Amaze is a virtual care membership, not insurance. Benefits, availability and costs vary by state and by the plan selected. © 2026 Wealth Builders Group LLC. <a href="https://optimumprotects.com/">optimumprotects.com</a>
+    Wealth Builders Group LLC, dba Optimum, is a licensed insurance agency. This page is a plain-language guide, not a contract; your plan documents govern. Classic Triad is a self-insured group health plan established through the member's own business and administered by a third-party administrator; it is not state-filed major medical insurance. <b>Cigna is the provider network the plan uses and is not the insurer of this plan.</b> TrueScripts administers the pharmacy benefit. Securest Benefits administers the plan. ManhattanLife DVH Select, Hospital Indemnity Select, Out-of-Pocket Protection and 24-Hour Accident are separate individual insurance policies underwritten by ManhattanLife; Sparkle Care dental and Amaze are separate from your medical plan, and Amaze is a virtual care membership, not insurance. Benefits, availability and costs vary by state and by the plan selected. © 2026 Wealth Builders Group LLC. <a href="https://optimumprotects.com/">optimumprotects.com</a>
   </div>
 </footer>
 
