@@ -5,9 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your Bright Life plan — how to use it</title>
 <meta name="description" content="Everything you need to use your Bright Life Health Shield plan: setup steps, which network you are on, prescriptions, who to call, and how to reach Jesse at Optimum.">
+<link rel="canonical" href="https://optimumprotects.com/brightlife/">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Optimum">
-<meta property="og:url" content="https://optimumprotects.com/brightlife">
+<meta property="og:url" content="https://optimumprotects.com/brightlife/">
 <meta property="og:title" content="Your Bright Life plan — how to use it">
 <meta property="og:description" content="Setup steps, which network you are on, prescriptions, who to call, and how to reach Jesse at Optimum.">
 <meta property="og:image" content="https://optimumprotects.com/brightlife/og-image.png">
@@ -245,8 +247,39 @@
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){ *{transition:none!important} html{scroll-behavior:auto} .reveal{opacity:1;transform:none} }
+  /* --- dental toggle + referral form (portable: copy with the matching markup) --- */
+  button.btn{cursor:pointer}
+  .dtoggle{display:inline-flex;gap:.25rem;background:var(--card);border:1px solid var(--line);border-radius:40px;padding:.3rem;margin:.1rem 0 .5rem;flex-wrap:wrap}
+  .dtoggle button{font-family:var(--ui);font-weight:600;font-size:.82rem;padding:.6rem 1.15rem;border-radius:40px;border:1px solid transparent;background:transparent;color:var(--muted);cursor:pointer;transition:.2s;white-space:nowrap}
+  .dtoggle button:hover{color:var(--ink)}
+  .dtoggle button[aria-selected="true"]{background:var(--gold);border-color:var(--gold);color:#2b2205}
+  .dtoggle button:focus-visible{outline:2px solid var(--gold-deep);outline-offset:2px}
+  .dhint{font-family:var(--ui);font-size:.8rem;color:var(--muted);margin:0 0 1.4rem}
+  @media(max-width:620px){.dtoggle{display:flex;width:100%}.dtoggle button{flex:1 1 0;text-align:center;padding:.6rem .4rem}}
+  .rform{margin-top:1.1rem;display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+  .rform .full{grid-column:1/-1}
+  .rform label{display:block;font-family:var(--ui);font-weight:600;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-bottom:.35rem}
+  .rform label .opt{text-transform:none;letter-spacing:0;font-weight:400}
+  .rform input,.rform textarea{width:100%;font-family:var(--body);font-size:.95rem;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;box-sizing:border-box}
+  .rform input:focus,.rform textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,162,74,.18)}
+  .rform textarea{min-height:84px;resize:vertical}
+  .rform .consent{display:flex;gap:.6rem;align-items:flex-start;font-family:var(--body);font-size:.88rem;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400;margin:0}
+  .rform .consent input{width:18px;height:18px;flex:0 0 auto;margin:.15rem 0 0}
+  .picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:.7rem;margin:1.3rem 0 .4rem}
+  .pick{display:flex;gap:.7rem;align-items:flex-start;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:.9rem 1rem;cursor:pointer;transition:.2s}
+  .pick:hover{border-color:var(--gold-soft)}
+  .pick.on{border-color:var(--gold);box-shadow:inset 0 0 0 40rem rgba(201,162,74,.06)}
+  .pick input{width:19px;height:19px;flex:0 0 auto;margin:.1rem 0 0;accent-color:var(--gold-deep);cursor:pointer}
+  .pick b{display:block;font-family:var(--ui);font-size:.92rem;color:var(--ink)}
+  .pick small{display:block;color:var(--muted);font-size:.82rem;margin-top:.2rem;line-height:1.45}
+  .xpanel{margin-top:1.5rem}
+  .xpanel > h3{font-family:var(--display);font-size:1.35rem;margin:0 0 .2rem}
+  .xtag{display:inline-block;font-family:var(--ui);font-weight:600;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:.9rem}
+  .rok{display:none;margin-top:1.1rem;background:var(--sage);border:1px solid #d7e2d1;border-left:5px solid var(--sage-deep);border-radius:14px;padding:1.1rem 1.3rem;color:var(--sage-deep);font-family:var(--ui);font-weight:600;font-size:.95rem}
+  @media(max-width:620px){.rform{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://optimumprotects.com/brightlife/#webpage","url":"https://optimumprotects.com/brightlife/","name":"Your Bright Life plan \u2014 how to use it","description":"Everything you need to use your Bright Life Health Shield plan: setup steps, which network you are on, prescriptions, who to call, and how to reach Jesse at Optimum.","isPartOf":{"@id":"https://optimumprotects.com/#website"},"about":{"@id":"https://optimumprotects.com/#organization"},"publisher":{"@id":"https://optimumprotects.com/#organization"},"inLanguage":"en-US"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://optimumprotects.com/brightlife/#faq","inLanguage":"en-US","mainEntity":[{"@type":"Question","name":"Which provider network does my Bright Life Health Shield plan use?","acceptedAnswer":{"@type":"Answer","text":"Your plan runs on the Cigna PPO. The Major Medical, Copay PPO and HSA plans all use it, and the network is printed on your ID card. Search the Cigna directory by ZIP code, then call the office and ask “Do you take Cigna PPO?” before you book — ask about the network, not about Bright Life."}},{"@type":"Question","name":"Do I need approval before surgery or an MRI on my Bright Life plan?","acceptedAnswer":{"@type":"Answer","text":"Yes. Before any surgery or advanced imaging, have the doctor's office call the approval number on your ID card and get the approval first, every time. If you are not sure who to call, Bright Life is 844-500-8729. Care that should have been approved in advance and was not is exactly where a bill becomes yours."}},{"@type":"Question","name":"Where do I find my Bright Life ID card?","acceptedAnswer":{"@type":"Answer","text":"Your digital ID card lives in the Employee Wellness Hub, along with your plan documents and your monthly activities. Sign in with the email address you enrolled with. The digital card in the Hub is the same card as the printed one, so you can use it before the printed card arrives."}},{"@type":"Question","name":"Who handles claims on a Bright Life Health Shield plan?","acceptedAnswer":{"@type":"Answer","text":"Marpai administers claims and eligibility — 844-573-3322. That is who your doctor's office calls to check eligibility, and where a claim goes. Your ID card is always the authority."}},{"@type":"Question","name":"Is there a waiting period on Bright Life elective surgery?","acceptedAnswer":{"@type":"Answer","text":"On the PPO 1250 and HSA 5500/8500 plans, elective surgery has a 90-day waiting period from your effective date."}},{"@type":"Question","name":"Which states are Bright Life medical plans not available in?","acceptedAnswer":{"@type":"Answer","text":"Bright Life medical plans are not available in Alaska, Delaware, Hawaii, Maryland, Minnesota, New Hampshire, Oregon, Vermont or Washington."}},{"@type":"Question","name":"How do I see a doctor at no cost on my Bright Life plan?","acceptedAnswer":{"@type":"Answer","text":"Save Our Live Doc in your phone — 940-548-3362, or 940-LIVEDOC. It is unlimited sessions at a $0 copay, for the whole family, any hour, and they can send a prescription to your pharmacy. Behavioral health is 866-890-3741."}},{"@type":"Question","name":"Does a hospital indemnity plan pay for same-day outpatient surgery?","acceptedAnswer":{"@type":"Answer","text":"No. Hospital Indemnity Select pays on a hospital confinement, including an observation stay, but it does not pay for same-day outpatient surgery where you go home the same afternoon. The Out-of-Pocket Protection plan's optional outpatient surgery benefit is the piece that covers that, up to twice a year."}},{"@type":"Question","name":"How do I get paid on a ManhattanLife deductible-buster policy?","acceptedAnswer":{"@type":"Answer","text":"These policies pay you, not the hospital — but only when you file a claim. Ask for the itemised bill with the procedure codes before you leave, then register and file at clients.manhattanlife.com, or send documents from your phone at easyupload.manhattanlife.com. Questions on a claim: 1-800-669-9030."}},{"@type":"Question","name":"Can I add dental if I did not take it when I enrolled?","acceptedAnswer":{"@type":"Answer","text":"Yes. A ManhattanLife DVH Select plan is a separate individual policy, so it is not tied to a Bright Life enrollment window and can be looked at at any time. Availability varies by state."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","@id":"https://optimumprotects.com/brightlife/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://optimumprotects.com/"},{"@type":"ListItem","position":2,"name":"Using your Bright Life plan","item":"https://optimumprotects.com/brightlife/"}]}</script>
 </head>
 
@@ -295,7 +328,7 @@
 <nav class="jump" aria-label="Sections">
   <div class="jumpwrap">
   <div class="wrap" id="jumpscroll">
-    <a href="#start">Start here</a><a href="#how">How it works</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#dental">Dental &amp; vision</a><a href="#imaging">Labs &amp; imaging</a><a href="#call">Who to call</a><a href="#wellness">Wellness</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
+    <a href="#start">Start here</a><a href="#how">How it works</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#dental">Dental &amp; vision</a><a href="#imaging">Labs &amp; imaging</a><a href="#extras">Extra coverage</a><a href="#call">Who to call</a><a href="#wellness">Wellness</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
   </div>
   <div class="jumphint" id="jumphint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></div>
   </div>
@@ -333,12 +366,11 @@
     </li>
     <li class="step" data-key="claims">
       <button class="box" aria-label="Mark done"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></button>
-      <div><h3>Save the claims number from your card</h3><p>Which one depends on your plan, and <b>your ID card is the authority</b> &mdash; not this page.</p>
+      <div><h3>Save the claims number from your card</h3><p>Your plans run on the <b>Cigna PPO</b>, and claims are handled by <b>Marpai</b>. Your ID card is always the authority &mdash; not this page.</p>
         <ul class="activate">
-          <li><b>Cigna plans</b> (Major Medical, Copay PPO, HSA) &mdash; Marpai <a href="tel:+18445733322">844-573-3322</a></li>
-          <li><b>PHCS / Visit Limit plans</b> (VL 1500, 2500, 3500) &mdash; TPA Exchange <a href="tel:+18447008729">844-700-8729</a></li>
+          <li>Marpai &mdash; claims &amp; eligibility <a href="tel:+18445733322">844-573-3322</a></li>
         </ul>
-        <p>Save whichever one is on your card as "my health plan claims." That's who your doctor's office calls to check eligibility and where a claim goes.</p></div>
+        <p>Save it as "my health plan claims." That's who your doctor's office calls to check eligibility, and where a claim goes.</p></div>
       <a class="btn ghost" href="tel:+18445008729">Not sure? Call Bright Life</a>
     </li>
   </ol>
@@ -360,7 +392,7 @@
       <p>Four things come with the job: sharing health and consumer insights through questionnaires, completing those questionnaires as part of your employment, an <strong>annual health screening</strong> (virtual or by survey), and taking part in research studies.</p>
     </div>
     <div>
-      <p><strong>The network follows the plan, and the ID card decides.</strong> Some Health Shield plans run on the <strong>Cigna PPO</strong>, others on <strong>PHCS</strong>. Which one you have was set when you enrolled. Always check the card before you check a directory &mdash; details are under <a href="#doctor">Finding a doctor</a>.</p>
+      <p><strong>Your care runs on the Cigna PPO.</strong> That is the network your doctors, hospitals and urgent cares come from, and it is printed on your ID card. Check the card before you check a directory &mdash; details are under <a href="#doctor">Finding a doctor</a>.</p>
       <p><strong>Premiums have to be paid on time.</strong> This is the part people get caught by: a late premium can mean the coverage lapses. If money is going to be tight in a given month, call before the date, not after.</p>
       <details class="expand">
         <summary>Your plan's benefit summary &mdash; find your plan name on your ID card</summary>
@@ -368,7 +400,6 @@
         <p><b>Cigna PPO &mdash; Copay plans:</b> <a href="https://drive.google.com/file/d/1VtGNyRsbswC0oJdndeLECNq7T5LuyFbi/view" target="_blank" rel="noopener">PPO 1250</a> · <a href="https://drive.google.com/file/d/1YoTBYTOqFiLJLm6wS4T4b3sHnuRmoztf/view" target="_blank" rel="noopener">PPO 2200</a> · <a href="https://drive.google.com/file/d/1oFcITpFbJJD8BWkf-9rahjMK1E8r2f_u/view" target="_blank" rel="noopener">PPO 3500</a></p>
         <p><b>Cigna PPO &mdash; Major Medical:</b> <a href="https://drive.google.com/file/d/1q5MfRyAcMiILguv3OSJ-fVA_fVPRJ_1p/view" target="_blank" rel="noopener">MM 2500</a> · <a href="https://drive.google.com/file/d/1kdb3DWCDzN7xQ6Bxq_MH4_pH6lbhn8SX/view" target="_blank" rel="noopener">MM 5300</a> · <a href="https://drive.google.com/file/d/1frRBz_PYo6KR5AQEePZRCg7weWJTdSJB/view" target="_blank" rel="noopener">MM 8100</a></p>
         <p><b>Cigna PPO &mdash; HSA:</b> <a href="https://drive.google.com/file/d/1Jd5QjHX3yVyJQmgFLeSZseczPkM2VYqA/view" target="_blank" rel="noopener">HSA 5500</a> · <a href="https://drive.google.com/file/d/11aGXDrh_kB9dbeAjGY_u3GRf1igwXcKo/view" target="_blank" rel="noopener">HSA 8500</a></p>
-        <p><b>PHCS &mdash; Visit Limit:</b> <a href="https://drive.google.com/file/d/13fvMTELOpK_qmOj6Cl6nDWgLk6G4qzag/view" target="_blank" rel="noopener">VL 1500</a> · <a href="https://drive.google.com/file/d/1HsAfx-9R5bgReHvdvlrhpLTm8qrvtWNi/view" target="_blank" rel="noopener">VL 2500</a> · <a href="https://drive.google.com/file/d/155wwHG9IcMwZPlXjhuINWezVrWRlxtZL/view" target="_blank" rel="noopener">VL 3500</a></p>
         <p>The full <a href="https://drive.google.com/file/d/1OR-0kG6GXOAyE9xweyiatv8sRx1IQzz9/view" target="_blank" rel="noopener">Bright Life Welcome Kit</a> covers the Wellness Associate side &mdash; activities, pay and what's expected of you.</p>
       </details>
     </div>
@@ -382,23 +413,25 @@
 <section id="doctor">
   <div class="kicker">Doctors &amp; hospitals</div>
   <h2>Finding a doctor.</h2>
-  <p class="lead">Everything here turns on one question: which network is your plan on? Your ID card answers it. Check the card first, then use the matching search below &mdash; a provider who takes Cigna may not take PHCS, and the other way round.</p>
+  <p class="lead">Your plan runs on the <b>Cigna PPO</b> &mdash; the Major Medical, Copay PPO and HSA plans all use it. Search that directory first, then make one phone call before you book.</p>
   <div class="grid2">
     <div class="card">
-      <h3>If your card says Cigna</h3>
-      <p>That's the Major Medical, Copay PPO and HSA plans. Search the Cigna directory by ZIP code.</p>
+      <h3>Search the Cigna directory</h3>
+      <p>Look up doctors, urgent cares, hospitals and specialists by ZIP code. The network on your ID card is the one to match.</p>
       <div class="btns"><a class="btn" href="https://hcpdirectory.cigna.com/web/public/consumer/directory/search" target="_blank" rel="noopener">Cigna provider search</a></div>
       <div class="say">"Do you take Cigna PPO?"<small>Ask about the network, not about Bright Life. Front desks know network names; most will never have heard of the plan.</small></div>
     </div>
     <div class="card">
-      <h3>If your card says PHCS</h3>
-      <p>That's the Visit Limit plans &mdash; VL 1500, 2500 and 3500. Search the MultiPlan directory, and this next part matters:</p>
-      <p><b>Choose "PHCS (Logo on front of card)."</b> There is a second option called PHCS Limited Benefit. It is not your network, and picking it will show you the wrong providers.</p>
-      <div class="btns"><a class="btn" href="https://providersearch.multiplan.com/" target="_blank" rel="noopener">PHCS provider search</a></div>
-      <div class="say">"Do you take PHCS &mdash; the logo on the front of the card?"<small>Say it that way and the office knows which of the two you mean.</small></div>
+      <h3>Let the office check you first</h3>
+      <p>A directory listing is a good sign, not a guarantee &mdash; offices join and leave networks. One call settles it before you are sitting in the chair.</p>
+      <ul>
+        <li>Ask them to verify eligibility at <a href="https://provider.brightlifehw.com" target="_blank" rel="noopener">provider.brightlifehw.com</a></li>
+        <li>Or to call Marpai on <a href="tel:+18445733322">844-573-3322</a></li>
+      </ul>
+      <div class="say">"Can you verify my eligibility before I book?"<small>If they say no, that is worth knowing now rather than after the visit.</small></div>
     </div>
   </div>
-  <p style="margin-top:1.25rem;color:var(--muted);font-size:.95rem">If the office wants to verify your eligibility before they'll book you, they can do it at <a href="https://provider.brightlifehw.com" target="_blank" rel="noopener">provider.brightlifehw.com</a> or by calling the claims number on your card. Find an in-network doctor, urgent care, ER and hospital <em>before</em> you need them, and you'll never think about the network again.</p>
+  <p style="margin-top:1.25rem;color:var(--muted);font-size:.95rem">Find an in-network doctor, urgent care, ER and hospital <em>before</em> you need them &mdash; save all four in your phone now, and you'll never think about the network again.</p>
 </section>
 
 <section id="rx" class="tint">
@@ -406,7 +439,7 @@
   <h2>Prescriptions.</h2>
   <div class="grid2">
     <div>
-      <p>Your pharmacy benefit runs through <strong>Verus Rx</strong>. What's covered depends on your plan, and the two formularies below are the lists that decide it &mdash; one for the Major Medical and HSA plans, one for the Copay PPO and Visit Limit plans, which cover <strong>generics only</strong>.</p>
+      <p>Your pharmacy benefit runs through <strong>Verus Rx</strong>. What's covered depends on your plan, and the two formularies below are the lists that decide it &mdash; one for the Major Medical and HSA plans, one for the Copay PPO plans, which cover <strong>generics only</strong>.</p>
       <p>Here's the part worth knowing: <strong>a medication prescribed by an Our Live Doc doctor can be $0</strong> when it's on the formulary. A free 24/7 telehealth visit that ends in a free prescription is the cheapest path to most routine care you have.</p>
       <p><strong>Maintenance medications:</strong> you get one 30-day supply at retail, and after that the plan requires mail order. Set that up before you're down to your last few days.</p>
     </div>
@@ -428,26 +461,85 @@
 <section id="dental" class="sage">
   <div class="kicker">Dental &amp; vision</div>
   <h2>Dental &amp; vision.</h2>
-  <p class="lead">If you opted into the Humana dental and vision benefits at enrollment, this section is yours. If you didn't, it isn't &mdash; and we can look at adding it at your next opportunity.</p>
-  <div class="grid2">
-    <div class="card">
-      <h3>Getting to your card</h3>
-      <p>Your digital cards live in the Humana portal, and the sign-up has two steps that trip almost everyone:</p>
-      <ul>
-        <li>Plan Type: choose <b>"Something Else."</b></li>
-        <li>Member ID: use only the <b>first 9 digits</b>. The 01 / 02 suffix identifies employee, spouse or child &mdash; leave it off.</li>
-        <li>Anyone <b>18 or over</b> makes their own account. Children under 18 appear on the primary's.</li>
-      </ul>
-      <div class="btns"><a class="btn ghost" href="https://www.humana.com/member/documents-and-forms" target="_blank" rel="noopener">Humana forms</a></div>
+  <p class="lead">Dental here comes one of two ways, and they work differently. Pick the one you have &mdash; if you aren't sure, the bottom of this section sorts it out.</p>
+  <div class="dtoggle" role="tablist" aria-label="Which dental plan you have">
+    <button type="button" role="tab" id="dt-ml" aria-controls="dp-ml" aria-selected="true">ManhattanLife DVH</button>
+    <button type="button" role="tab" id="dt-hum" aria-controls="dp-hum" aria-selected="false">Humana through Bright Life</button>
+  </div>
+  <p class="dhint">This page remembers your choice on this device.</p>
+
+  <div class="dpanel" id="dp-ml" role="tabpanel" aria-labelledby="dt-ml">
+    <p>If you took the <b>DVH Select</b> plan with me, this is yours. It's an individual ManhattanLife policy &mdash; separate from Bright Life, and it stays with you even if your Wellness Associate job ends.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>What you get from day one</h3>
+        <p>Preventive care starts immediately. No waiting period, and the deductible never applies to it.</p>
+        <ul>
+          <li>Two cleanings, two exams, two sets of X-rays and two fluoride treatments &mdash; per person, per year</li>
+          <li>Dentists come from the <b>Careington Maximum Care PPO</b> network &mdash; over 100,000 of them</li>
+          <li>Your booklet carries the full schedule for basic and major work, plus vision and hearing</li>
+        </ul>
+        <div class="btns">
+          <a class="btn" href="https://manhattanlife.solutionssimplified.com/" target="_blank" rel="noopener">Find a dentist</a>
+          <a class="btn ghost" href="https://www.canva.com/design/DAG1Om0dUkM/FRQIK30PSFf9SipYdE91Gw/view" target="_blank" rel="noopener">DVH Select booklet</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Booking your first visit</h3>
+        <p>Search the Careington network first, then call the office and confirm before you book &mdash; the same habit as your medical network.</p>
+        <div class="say">"I have the ManhattanLife DVH Select plan on the Careington network &mdash; do you take Careington?"<small>Ask before you book. An in-network visit costs a great deal less than the same visit out of network.</small></div>
+        <ul>
+          <li>Careington <a href="tel:+18002900523">800-290-0523</a></li>
+          <li>ManhattanLife policyholder service <a href="tel:+18006699030">1-800-669-9030</a></li>
+          <li>ID cards and claims: <a href="https://clients.manhattanlife.com/" target="_blank" rel="noopener">clients.manhattanlife.com</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="card">
-      <h3>Finding a dentist</h3>
-      <p>Search Humana's directory, then call the office and confirm before you book &mdash; same habit as your medical network.</p>
-      <div class="btns"><a class="btn" href="https://www.humana.com/findadentist" target="_blank" rel="noopener">Find a dentist</a></div>
-      <ul>
-        <li>Dental <a href="tel:+18664277478">866-427-7478</a></li>
-        <li>Vision <a href="tel:+18773982980">877-398-2980</a></li>
-      </ul>
+    <details class="expand">
+      <summary>If your dentist isn't on the Careington network</summary>
+      <p>You can still go &mdash; the network is optional. The plan pays the same percentages either way; what changes is the amount it pays them on, so your share will be larger. Preventive is the one that moves: it pays 100% in network and 80% out.</p>
+      <p>Two ways to get paid back. The office can bill the claim on the standard ADA form, or you can pay at the visit and file the claim yourself. Either way, <b>take the itemised receipt with the procedure codes before you leave</b> &mdash; the claim needs it. You have 15 months from the date of service.</p>
+      <p>If a price sounds high, text me before you book and I'll compare it against a network office near you.</p>
+    </details>
+    <details class="expand">
+      <summary>Three benefits that start later than day one</summary>
+      <p><b>Orthodontia</b> &mdash; covered at any age, in network, and it begins paying in year two at 50%, up to $1,500 over the life of the plan. If braces or Invisalign are the reason you wanted this, talk to me about timing first.</p>
+      <p><b>Hearing</b> &mdash; the hearing benefit opens after 12 months, then pays up to $750 per ear each year.</p>
+      <p><b>Eyeglass frames</b> &mdash; frames open after 6 months. Exams and lenses don't wait.</p>
+      <p class="dhint" style="margin:.8rem 0 0">Vision and hearing are optional riders, so they're only on your plan if you chose them. Your booklet says which &mdash; or ask me.</p>
+    </details>
+  </div>
+
+  <div class="dpanel" id="dp-hum" role="tabpanel" aria-labelledby="dt-hum" hidden>
+    <p>If you opted into the <b>Humana</b> dental and vision benefits when you enrolled as a Wellness Associate, this is yours. It runs alongside your medical plan and is billed with it.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>Getting to your card</h3>
+        <p>Your digital cards live in the Humana portal, and the sign-up has steps that trip almost everyone:</p>
+        <ul>
+          <li>Plan Type: choose <b>"Something Else."</b></li>
+          <li>Member ID: use only the <b>first 9 digits</b>. The 01 / 02 suffix identifies employee, spouse or child &mdash; leave it off.</li>
+          <li>Anyone <b>18 or over</b> makes their own account. Children under 18 appear on the primary's.</li>
+        </ul>
+        <div class="btns"><a class="btn ghost" href="https://www.humana.com/member/documents-and-forms" target="_blank" rel="noopener">Humana forms</a></div>
+      </div>
+      <div class="card">
+        <h3>Finding a dentist</h3>
+        <p>Search Humana's directory, then call the office and confirm before you book &mdash; same habit as your medical network.</p>
+        <div class="btns"><a class="btn" href="https://www.humana.com/findadentist" target="_blank" rel="noopener">Find a dentist</a></div>
+        <ul>
+          <li>Dental <a href="tel:+18664277478">866-427-7478</a></li>
+          <li>Vision <a href="tel:+18773982980">877-398-2980</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="rule">
+    <strong>Not sure which one you have?</strong> Tell me and I'll check it in a minute. And if you have neither, a DVH Select plan is a separate individual policy &mdash; it isn't tied to a Bright Life enrollment window, so we can look at it whenever you want. Tell me your state and I'll tell you what's available there.
+    <div class="btns" style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem">
+      <a class="btn" href="sms:+14438951832?body=Hi%20Jesse%2C%20a%20question%20about%20my%20dental%20coverage.">Text Jesse</a>
+      <a class="btn ghost" href="tel:+14438951832">Call 443-895-1832</a>
     </div>
   </div>
 </section>
@@ -469,6 +561,115 @@
   </div>
 </section>
 
+<section id="extras" class="sage">
+  <div class="kicker">Optional coverage</div>
+  <h2>Did you add a deductible buster?</h2>
+  <p class="lead">Some people add a separate ManhattanLife policy alongside their medical plan to cover what the deductible leaves behind. They are not part of your Bright Life plan &mdash; they are your own policies, and they pay <b>you</b>. Tick what you bought and the notes appear below. This page will remember them on this device.</p>
+  <div class="picks">
+    <label class="pick"><input type="checkbox" data-extra="his"><span><b>Hospital Indemnity Select</b><small>A lump sum when you're admitted to hospital</small></span></label>
+    <label class="pick"><input type="checkbox" data-extra="oop"><span><b>Out-of-Pocket Protection</b><small>Admission, daily stay, office visits &mdash; the Gap plan</small></span></label>
+    <label class="pick"><input type="checkbox" data-extra="acc"><span><b>24-Hour Accident</b><small>Reimburses what an accident actually costs you</small></span></label>
+  </div>
+  <p class="dhint" id="xnone">Not sure what you have? <a href="sms:+14438951832?body=Hi%20Jesse%2C%20a%20question%20about%20my%20extra%20coverage.">Text me</a> and I'll read it off your file in a minute.</p>
+
+  <div class="xpanel" data-xp="his" hidden>
+    <span class="xtag">Your policy</span>
+    <h3>Hospital Indemnity Select</h3>
+    <p class="lead">This is the one that pays a lump sum when you're admitted &mdash; the amount you chose, usually sized against the deductible or out-of-pocket maximum on your medical plan. It pays you directly, on top of everything else.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>What triggers a payment</h3>
+        <ul>
+          <li><b>A hospital confinement</b> &mdash; your chosen benefit, paid to you</li>
+          <li><b>An observation stay.</b> If you're admitted and discharged within 12 to 24 hours, it still pays &mdash; 25% of your benefit on the one-day option, 100% on the others. Most plans pay nothing at all for observation, and hospitals classify a lot of short stays that way, so this one matters.</li>
+          <li><b>ER or urgent care, $150</b>, up to 6 times a year &mdash; <b>for an injury</b>, not for sickness</li>
+          <li><b>Ambulance, $200</b> per trip, ground or air, up to 4 times a year. It's in the base plan, not an extra.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Two things worth knowing</h3>
+        <p><b>It resets.</b> Sixty days after you're discharged, the benefit restores in full. A second, unrelated stay later in the year can pay again.</p>
+        <p><b>Mental health pays differently.</b> $175 a day, up to 7 days a year &mdash; and it's paid <em>instead of</em> the confinement benefit, not on top of it.</p>
+        <p>If you added the skilled nursing, first-day admission or outpatient surgical riders, your booklet lists those amounts. The continuing daily benefit after the first day varies by state, so check yours rather than assuming.</p>
+      </div>
+    </div>
+    <div class="rule"><strong>The gap to know about.</strong> This plan pays on a hospital confinement. It does <b>not</b> pay for same-day outpatient surgery &mdash; the kind where you go home the same afternoon. If that worries you, the Out-of-Pocket Protection plan's outpatient surgery benefit is the piece that covers it. Ask me and I'll tell you whether you already have it.</div>
+  </div>
+
+  <div class="xpanel" data-xp="oop" hidden>
+    <span class="xtag">Your policy</span>
+    <h3>Out-of-Pocket Protection &mdash; the Gap plan</h3>
+    <p class="lead">Pays you directly, in addition to any other insurance you have. No deductible to meet first, and no network to stay inside.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>What it pays automatically</h3>
+        <ul>
+          <li><b>Hospital admission</b> &mdash; the amount you selected, once a year</li>
+          <li><b>Daily inpatient stay</b> &mdash; your daily amount, up to 10 days per confinement (31 days in Maine, Texas and Utah)</li>
+          <li><b>Doctor's office visits</b> &mdash; 2 a year, per person covered</li>
+        </ul>
+        <p>Mental and nervous disorders and substance abuse are not covered under the daily inpatient benefit. Complications of pregnancy are covered; the pregnancy itself is not.</p>
+      </div>
+      <div class="card">
+        <h3>What you may have added</h3>
+        <ul>
+          <li><b>Outpatient surgery</b> &mdash; 2 a year, for surgery at an ambulatory surgical centre or outpatient hospital facility. <b>This is the benefit that covers same-day surgery</b>, which a hospital indemnity plan does not.</li>
+          <li><b>Emergency accident</b> &mdash; up to $250 per injury, 4 times a year (2 in Florida). The treatment has to happen <b>within 72 hours</b> of the injury, so go the same day.</li>
+        </ul>
+        <p>The policy renews to age 69 &mdash; 65 in California.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="xpanel" data-xp="acc" hidden>
+    <span class="xtag">Your policy</span>
+    <h3>24-Hour Accident</h3>
+    <p class="lead">This one works differently from the other two. Instead of paying a set amount, the medical expense benefit <b>reimburses what the accident actually costs you</b>, up to the amount you bought.</p>
+    <div class="grid2">
+      <div class="card">
+        <h3>How the reimbursement works</h3>
+        <p>Break a bone, get the bills, send them in. If the bills come to $3,200 and you bought the $4,000 level, you're reimbursed $3,200. If you bought $2,000, you're reimbursed $2,000 and the rest is yours.</p>
+        <p><b>It's per accident, with no annual maximum.</b> A second accident later in the year starts again from the top.</p>
+      </div>
+      <div class="card">
+        <h3>The rest of it</h3>
+        <ul>
+          <li><b>Air and ground ambulance</b> &mdash; a substantial benefit, and the one people forget to claim</li>
+          <li><b>Daily hospital confinement</b> if the accident puts you in a bed</li>
+          <li>Accidental death and dismemberment pay <b>fixed amounts</b> from a schedule, unlike the medical expense benefit</li>
+        </ul>
+        <p>Your booklet has the exact figures for the level you chose.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="xpanel" id="xclaim" hidden>
+    <div class="rule">
+      <strong>However many you ticked, this is the part that matters.</strong> These policies pay <b>you</b> &mdash; but only when you file a claim. Nothing arrives automatically, and the hospital will not do it for you.
+    </div>
+    <div class="grid2" style="margin-top:1.5rem">
+      <div class="card">
+        <h3>Do this at the hospital</h3>
+        <ul>
+          <li><b>Ask for the itemised bill</b> with the procedure codes before you leave, or as soon as it's ready. Every one of these claims needs it.</li>
+          <li>Keep the discharge paperwork. It proves the dates, which is what sets the benefit.</li>
+          <li>If you were kept for observation rather than admitted, say so on the claim &mdash; it is still payable.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Then file it</h3>
+        <ul>
+          <li>Register and file at <a href="https://clients.manhattanlife.com/" target="_blank" rel="noopener">clients.manhattanlife.com</a> &mdash; your policy has to be in force before registration works, and the site needs JavaScript on and pop-up blockers off</li>
+          <li>Send documents from your phone at <a href="https://easyupload.manhattanlife.com/" target="_blank" rel="noopener">easyupload.manhattanlife.com</a></li>
+          <li>Questions on a claim: <a href="tel:+18006699030">1-800-669-9030</a></li>
+        </ul>
+        <div class="btns"><a class="btn" href="sms:+14438951832?body=Hi%20Jesse%2C%20a%20question%20about%20my%20extra%20coverage.">Text me if a claim stalls</a></div>
+      </div>
+    </div>
+    <p style="margin-top:1.4rem;color:var(--muted);font-size:.95rem">Benefits, riders and amounts vary by state and by what you selected when you applied &mdash; your own policy booklet is the authority, not this page. If you can't find it, I can send you another copy.</p>
+  </div>
+</section>
+
 <section id="call">
   <div class="kicker">Your people</div>
   <h2>Who to call.</h2>
@@ -476,10 +677,10 @@
   <div class="vendors">
     <div class="vendor tealchip"><div><div class="use">Your plan</div><h3>Bright Life</h3><a href="tel:+18445008729">844-500-8729</a><br><a href="https://employeewellnesshub.app/login" target="_blank" rel="noopener">Employee Wellness Hub</a><small>The general line, and the one to use when you don't know who else to ask. The Hub holds your ID cards, plan documents and monthly activities.</small><a class="jumpto" href="#start">How to set it up: Start here ↑</a></div><div class="qr" data-qr="https://employeewellnesshub.app/login"></div></div>
     <div class="vendor tealchip"><div><div class="use">Claims &amp; eligibility — Cigna plans</div><h3>Marpai</h3><a href="tel:+18445733322">844-573-3322</a><small>Major Medical, Copay PPO and HSA plans. This is the name printed on your digital card, and who your doctor's office calls to verify you.</small><a class="jumpto" href="#doctor">Which network am I on? ↑</a></div><div class="qr" data-qr="tel:+18445733322"></div></div>
-    <div class="vendor tealchip"><div><div class="use">Claims &amp; eligibility — VL plans</div><h3>TPA Exchange</h3><a href="tel:+18447008729">844-700-8729</a><small>Visit Limit plans on PHCS — VL 1500, 2500 and 3500. Check your ID card; the card is the authority on which of these two is yours.</small><a class="jumpto" href="#doctor">Which network am I on? ↑</a></div><div class="qr" data-qr="tel:+18447008729"></div></div>
     <div class="vendor"><div><div class="use">24/7 telehealth, $0</div><h3>Our Live Doc</h3><a href="tel:+19405483362">940-548-3362</a><br><a href="tel:+18668903741">Behavioral health 866-890-3741</a><br><a href="https://ourlivedoc.com" target="_blank" rel="noopener">ourlivedoc.com</a><small>Unlimited, no copay, whole family, any hour. They prescribe — and a medication they prescribe can be $0 on your formulary. Support: <a href="mailto:support@ourlivedoc.com">support@ourlivedoc.com</a></small><a class="jumpto" href="#rx">How it saves you money: Prescriptions ↓</a></div><div class="qr" data-qr="https://ourlivedoc.com"></div></div>
     <div class="vendor"><div><div class="use">Pharmacy benefit</div><h3>Verus Rx</h3><a href="tel:+18008380007">800-838-0007</a><br><a href="https://verusrx.myrxplan.com" target="_blank" rel="noopener">verusrx.myrxplan.com</a><small>24/7. <a href="mailto:CustomerService@verus-rx.com">CustomerService@verus-rx.com</a> · fax 800-856-0327. Maintenance medications move to mail order after the first 30-day fill.</small><a class="jumpto" href="#rx">How to use it: Prescriptions ↓</a></div><div class="qr" data-qr="https://verusrx.myrxplan.com"></div></div>
-    <div class="vendor sagechip"><div><div class="use">Dental &amp; vision, if elected</div><h3>Humana</h3><a href="tel:+18664277478">Dental 866-427-7478</a><br><a href="tel:+18773982980">Vision 877-398-2980</a><br><a href="https://www.humana.com/findadentist" target="_blank" rel="noopener">Find a dentist</a><small>Register with Plan Type "Something Else" and the first 9 digits of your member ID.</small><a class="jumpto" href="#dental">How to use it: Dental &amp; vision ↑</a></div><div class="qr" data-qr="https://www.humana.com/findadentist"></div></div>
+    <div class="vendor sagechip" data-dental="ml"><div><div class="use">Dental, vision &amp; hearing</div><h3>ManhattanLife</h3><a href="tel:+18006699030">1-800-669-9030</a><br><a href="https://manhattanlife.solutionssimplified.com/" target="_blank" rel="noopener">Find a dentist</a><small>DVH Select on the Careington network &mdash; Careington 800-290-0523. ID cards and claims at clients.manhattanlife.com.</small><a class="jumpto" href="#dental">How to use it: Dental &amp; vision &uarr;</a></div><div class="qr" data-qr="https://manhattanlife.solutionssimplified.com/"></div></div>
+    <div class="vendor sagechip" data-dental="hum" hidden><div><div class="use">Dental &amp; vision, if elected</div><h3>Humana</h3><a href="tel:+18664277478">Dental 866-427-7478</a><br><a href="tel:+18773982980">Vision 877-398-2980</a><br><a href="https://www.humana.com/findadentist" target="_blank" rel="noopener">Find a dentist</a><small>Register with Plan Type "Something Else" and the first 9 digits of your member ID.</small><a class="jumpto" href="#dental">How to use it: Dental &amp; vision ↑</a></div><div class="qr" data-qr="https://www.humana.com/findadentist"></div></div>
     <div class="vendor sagechip"><div><div class="use">Payments &amp; changes</div><h3>Bright Life Support Hub</h3><a href="https://support.everon.tech/support/bright-life" target="_blank" rel="noopener">Open a ticket</a><small>Payments, address changes, plan or dependent changes, cancellation, and a card that arrived wrong. It verifies you by email. Changes outside open enrollment need a qualifying life event.</small><a class="jumpto" href="#service">Customer service details ↓</a></div><div class="qr" data-qr="https://support.everon.tech/support/bright-life"></div></div>
     <div class="vendor sagechip"><div><div class="use">Your employment &amp; HSA</div><h3>Bright Life HR</h3><a href="mailto:admin@brightlifehw.com">admin@brightlifehw.com</a><br><a href="tel:+18445008729">Lively HSA 844-500-8729</a><small>Payroll, life events and anything about your Wellness Associate status. Trouble getting in at all? <a href="mailto:recruitersupport@brightlifehw.com">recruitersupport@brightlifehw.com</a></small></div><div class="qr" data-qr="mailto:admin@brightlifehw.com"></div></div>
   </div>
@@ -517,7 +718,7 @@
 <section id="service" class="service">
   <div class="kicker">Customer service</div>
   <h2>Questions about your plan?</h2>
-  <p class="lead">Claims and eligibility go to the administrator on your ID card — Marpai or TPA Exchange. Everything else — payments, an address change, a plan or dependent change, cancellation, a card that came wrong — goes to Bright Life. Not sure, or not getting anywhere? Call me instead.</p>
+  <p class="lead">Claims and eligibility go to Marpai, the administrator on your ID card. Everything else — payments, an address change, a plan or dependent change, cancellation, a card that came wrong — goes to Bright Life. Not sure, or not getting anywhere? Call me instead.</p>
   <div class="svc-grid">
     <div class="svc">
       <div class="svc-lab">Phone</div>
@@ -539,8 +740,30 @@
   <div class="grid3">
     <div class="card"><h3>Life</h3><p>Term, whole life, final expense, and IUL — including living-benefits policies that pay while you're alive if you're diagnosed with something serious. Protecting the people who depend on you.</p><a class="btn ghost" href="https://optimumprotects.com/life" target="_blank" rel="noopener">Learn about life</a></div>
     <div class="card"><h3>Retirement</h3><p>Protect savings from market loss, create guaranteed income you can't outlive, and review where your 401(k) or IRA actually sits. Education first — you decide.</p><a class="btn ghost" href="https://optimumprotects.com/retirement" target="_blank" rel="noopener">Learn about retirement</a></div>
-    <div class="card"><h3>Someone you know</h3><p>The biggest thank-you I can get is an introduction. If a friend or family member is paying too much or has nothing, send them my way and I'll take care of them the same way.</p><a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20I%27d%20like%20to%20introduce%20you%20to%20someone.">Text me an intro</a></div>
+    <div class="card"><h3>Someone you know</h3><p>The biggest thank-you I can get is an introduction. If a friend or family member is paying too much or has nothing, send them my way and I'll take care of them the same way.</p><button type="button" class="btn ghost" id="referopen">Introduce someone</button></div>
   </div>
+  <details class="expand" id="refer" style="max-width:none">
+    <summary>Introduce someone to me &mdash; it takes a minute</summary>
+    <p>I'll reach out, introduce myself properly, and take it from there. Nothing about this changes your own coverage, and there's no obligation on either of you.</p>
+    <form class="rform" id="referform" action="https://formsubmit.co/wealthbuildersgroupllc@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="REFERRAL from the Bright Life page">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://optimumprotects.com/brightlife/?referred=1">
+      <input type="hidden" name="Source page" value="/brightlife/">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <div><label for="rf1">Your name</label><input id="rf1" type="text" name="Your name" required autocomplete="name"></div>
+      <div><label for="rf2">Your phone</label><input id="rf2" type="tel" name="Your phone" required autocomplete="tel"></div>
+      <div class="full"><label for="rf3">Your email</label><input id="rf3" type="email" name="Your email" required autocomplete="email"></div>
+      <div><label for="rf4">Their name</label><input id="rf4" type="text" name="Their name" required autocomplete="off"></div>
+      <div><label for="rf5">Their phone</label><input id="rf5" type="tel" name="Their phone" required autocomplete="off"></div>
+      <div class="full"><label for="rf6">Their email <span class="opt">(optional)</span></label><input id="rf6" type="email" name="Their email" autocomplete="off"></div>
+      <div class="full"><label for="rf7">Anything I should know? <span class="opt">(optional)</span></label><textarea id="rf7" name="Notes" placeholder="What's going on for them &mdash; no coverage, premium went up, turning 65, a new baby?"></textarea></div>
+      <label class="consent full"><input type="checkbox" name="They agreed to the introduction" value="Yes" required> They know you're passing their details to me, and they're happy to hear from me.</label>
+      <div class="full"><button type="submit" class="btn">Send the introduction</button></div>
+    </form>
+    <div class="rok" id="referok">Got it &mdash; thank you. I'll reach out to them, and I'll let you know once I have.</div>
+  </details>
 </section>
 
 </main>
@@ -567,7 +790,7 @@
 
 <footer>
   <div class="wrap">
-    Wealth Builders Group LLC, dba Optimum, is a licensed insurance agency. This page is a plain-language guide, not a contract; your plan documents and Bright Life's own materials govern. Health Shield medical plans are group coverage available through employment as a Bright Life Wellness Associate; eligibility depends on active Wellness Associate status and premiums paid on time. Cigna and PHCS are provider networks; Marpai and TPA Exchange administer claims. Our Live Doc, Verus Rx, Lively and Humana are services provided through Bright Life and are not insurance. Product availability, benefits and costs vary by state and plan; Bright Life medical plans are not available in AK, DE, HI, MD, MN, NH, OR, VT or WA. © 2026 Wealth Builders Group LLC. <a href="https://optimumprotects.com/">optimumprotects.com</a>
+    Wealth Builders Group LLC, dba Optimum, is a licensed insurance agency. This page is a plain-language guide, not a contract; your plan documents and Bright Life's own materials govern. Health Shield medical plans are group coverage available through employment as a Bright Life Wellness Associate; eligibility depends on active Wellness Associate status and premiums paid on time. Cigna is the provider network; Marpai administers claims. Our Live Doc, Verus Rx, Lively and Humana are services provided through Bright Life and are not insurance. Product availability, benefits and costs vary by state and plan; Bright Life medical plans are not available in AK, DE, HI, MD, MN, NH, OR, VT or WA. © 2026 Wealth Builders Group LLC. <a href="https://optimumprotects.com/">optimumprotects.com</a>
   </div>
 </footer>
 
@@ -643,6 +866,92 @@
     setTimeout(function(){ els.forEach(function(el){ var r=el.getBoundingClientRect(); if(r.top < innerHeight*1.1){ show(el); } }); },600);
     window.addEventListener('load',function(){ setTimeout(function(){ els.forEach(show); io.disconnect(); },2500); });
   })();
+  // --- dental toggle: remembers the client's choice on this device ---
+  function wake(el){ if(!el) return; if(el.classList) el.classList.add('in');
+    var r=el.querySelectorAll?el.querySelectorAll('.reveal'):[]; for(var i=0;i<r.length;i++) r[i].classList.add('in'); }
+  (function(){
+    var tabs=[].slice.call(document.querySelectorAll('.dtoggle [role=tab]'));
+    if(!tabs.length) return;
+    var KEY='op-dental-choice';
+    function apply(id,save){
+      tabs.forEach(function(t){
+        var on=(t.id===id);
+        t.setAttribute('aria-selected',on?'true':'false');
+        t.tabIndex = on?0:-1;
+        var p=document.getElementById(t.getAttribute('aria-controls'));
+        if(p){ p.hidden=!on; if(on) wake(p); }
+      });
+      var key=(id==='dt-hum')?'hum':'ml';
+      [].forEach.call(document.querySelectorAll('[data-dental]'),function(e){
+        var on=(e.getAttribute('data-dental')===key); e.hidden=!on; if(on) wake(e);
+      });
+      if(save){ try{ localStorage.setItem(KEY,key); }catch(err){} }
+    }
+    var saved=null; try{ saved=localStorage.getItem(KEY); }catch(err){}
+    apply(saved==='hum'?'dt-hum':'dt-ml',false);
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){ apply(t.id,true); });
+      t.addEventListener('keydown',function(e){
+        var d = e.key==='ArrowRight'?1 : e.key==='ArrowLeft'?-1 : 0;
+        if(!d) return; e.preventDefault();
+        var n=tabs[(i+d+tabs.length)%tabs.length]; n.focus(); apply(n.id,true);
+      });
+    });
+  })();
+
+  // --- optional extra policies: remembered tick boxes ---
+  (function(){
+    var boxes=[].slice.call(document.querySelectorAll('.pick input[data-extra]'));
+    if(!boxes.length) return;
+    var KEY='op-extras', none=document.getElementById('xnone'), claim=document.getElementById('xclaim');
+    function apply(save){
+      var any=false;
+      boxes.forEach(function(b){
+        var k=b.getAttribute('data-extra');
+        b.parentNode.classList.toggle('on',b.checked);
+        var p=document.querySelector('[data-xp="'+k+'"]');
+        if(p){ p.hidden=!b.checked; if(b.checked) wake(p); }
+        if(b.checked) any=true;
+      });
+      if(claim){ claim.hidden=!any; if(any) wake(claim); }
+      if(none) none.hidden=any;
+      if(save){ try{ localStorage.setItem(KEY,JSON.stringify(boxes.filter(function(b){return b.checked;}).map(function(b){return b.getAttribute('data-extra');}))); }catch(err){} }
+    }
+    try{ var saved=JSON.parse(localStorage.getItem(KEY)||'[]');
+      if(saved && saved.length) boxes.forEach(function(b){ b.checked = saved.indexOf(b.getAttribute('data-extra'))>-1; });
+    }catch(err){}
+    apply(false);
+    boxes.forEach(function(b){ b.addEventListener('change',function(){ apply(true); }); });
+  })();
+
+  // --- referral form: sends to Jesse without leaving the page ---
+  (function(){
+    var f=document.getElementById('referform'), det=document.getElementById('refer'),
+        open=document.getElementById('referopen'), ok=document.getElementById('referok');
+    if(open&&det) open.addEventListener('click',function(){
+      det.open=true; det.scrollIntoView({behavior:'smooth',block:'center'});
+      var first=det.querySelector('input:not([type=hidden])'); if(first) setTimeout(function(){first.focus();},400);
+    });
+    if(det && /[?&]referred=1/.test(location.search)){ det.open=true; if(f) f.style.display='none'; if(ok) ok.style.display='block'; }
+    if(!f) return;
+    f.addEventListener('submit',function(e){
+      if(f.reportValidity && !f.reportValidity()) return;
+      if(!window.fetch) return;              // old browser: let the normal POST happen
+      e.preventDefault();
+      var btn=f.querySelector('button[type=submit]'), label=btn.textContent;
+      btn.disabled=true; btn.textContent='Sending\u2026';
+      var data={}; new FormData(f).forEach(function(v,k){ if(k.charAt(0)!=='_') data[k]=v; });
+      data._subject='REFERRAL from the Bright Life page'; data._template='table';
+      fetch('https://formsubmit.co/ajax/wealthbuildersgroupllc@gmail.com',{
+        method:'POST',
+        headers:{'Content-Type':'application/json','Accept':'application/json'},
+        body:JSON.stringify(data)
+      }).then(function(r){ if(!r.ok) throw new Error('bad status'); return r.json(); })
+        .then(function(){ f.style.display='none'; if(ok) ok.style.display='block'; })
+        .catch(function(){ btn.disabled=false; btn.textContent=label; f.submit(); });   // fall back to the plain POST
+    });
+  })();
+
   // vCard
   qr(document.getElementById('vcardqr'),'https://optimumprotects.com/brightlife/jesse-stamm.vcf',100);
 })();
