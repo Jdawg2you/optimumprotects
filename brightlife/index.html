@@ -66,6 +66,22 @@
   .hero-card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:18px;padding:1.4rem 1.6rem;box-shadow:0 12px 30px rgba(26,23,18,.06)}
   .hero-card strong{display:block;font-family:var(--ui);letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;color:var(--gold-deep,#8A6F22);font-size:1rem;margin-bottom:.3rem}
   .hero-card span{color:var(--muted);font-size:.95rem}
+  .onerule{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:18px;box-shadow:0 12px 30px rgba(26,23,18,.06);overflow:hidden}
+  .onerule summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:.85rem;padding:1rem 1.15rem}
+  .onerule summary::-webkit-details-marker{display:none}
+  .onerule summary:focus-visible{outline:2px solid var(--gold-deep);outline-offset:-3px;border-radius:14px}
+  .onerule .orbadge{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(201,162,74,.16);color:var(--gold-deep);display:grid;place-items:center}
+  .onerule .orbadge svg{width:18px;height:18px}
+  .onerule .ortxt{flex:1;min-width:0}
+  .onerule .ortxt b{display:block;font-family:var(--ui);font-size:.95rem;font-weight:700;color:var(--ink);line-height:1.3}
+  .onerule .ortxt i{display:block;font-style:normal;font-size:.82rem;color:var(--muted);margin-top:.12rem}
+  .onerule .orchev{flex:none;color:var(--gold-deep);transition:transform .25s ease}
+  .onerule .orchev svg{width:16px;height:16px;display:block}
+  .onerule[open] .orchev{transform:rotate(180deg)}
+  .onerule .orbody{padding:.95rem 1.15rem 1.15rem;border-top:1px solid var(--line)}
+  .onerule .orbody p{color:var(--muted);font-size:.92rem;margin:0 0 .6rem}
+  .onerule .orbody p:last-child{margin-bottom:0}
+  .onerule .orbody .num{font-family:var(--ui);font-size:1.5rem;font-weight:800;color:var(--ink);text-decoration:none;display:block;margin:.1rem 0 .5rem}
   .heroside{display:flex;flex-direction:column}
   .stories{display:block;margin-top:.9rem;background:var(--sage-deep);color:#F1F5EE;border-radius:18px;padding:1.1rem 1.3rem;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
   .stories::after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:rgba(201,162,74,.18);right:-60px;top:-70px}
@@ -304,16 +320,22 @@
       <div>
         <div class="kicker">Your client resource page</div>
         <h1>Welcome. Here's how to use your new health plan.</h1>
-        <p>You're now a Wellness Associate with Bright Life Health &amp; Wellness, and that job is what makes you eligible for your Health Shield medical plan. This page is everything you need to actually use the coverage — where your ID card lives, who to call, and the one rule that keeps a big bill from landing on you. Bookmark it.</p>
+        <p>You're now a Wellness Associate with Bright Life Health &amp; Wellness, and that job is what makes you eligible for your Health Shield medical plan. This page is everything you need to actually use the coverage — where your ID card lives, who to call, and the one step that keeps a big bill from landing on you. Bookmark it.</p>
       </div>
       <div class="heroside">
-      <div class="hero-card">
-        <strong>The one rule</strong>
-        <span>Before any surgery or advanced imaging, have the doctor's office call the approval number on your ID card. Get the approval first, every time.</span>
-        <a class="num" href="tel:+18445008729">844-500-8729</a>
-        <span>That's Bright Life if you're not sure who to call. Then call me and we'll sort it out together.</span>
-        <span style="margin-top:.5rem">On the <b>PPO&nbsp;1250</b> and <b>HSA&nbsp;5500/8500</b> plans, elective surgery has a <b>90-day waiting period</b> from your effective date.</span>
-      </div>
+      <details class="onerule">
+        <summary>
+          <span class="orbadge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16.5h.01"/></svg></span>
+          <span class="ortxt"><b>Read this before you book anything major</b><i>Surgery or advanced imaging &mdash; one step first</i></span>
+          <span class="orchev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
+        </summary>
+        <div class="orbody">
+          <p>Before any surgery or advanced imaging, have the doctor's office call the approval number on your ID card. <b>Get the approval first, every time.</b></p>
+          <a class="num" href="tel:+18445008729">844-500-8729</a>
+          <p>That's Bright Life if you're not sure who to call. Then call me and we'll sort it out together.</p>
+          <p>On the <b>PPO&nbsp;1250</b> and <b>HSA&nbsp;5500/8500</b> plans, elective surgery has a <b>90-day waiting period</b> from your effective date.</p>
+        </div>
+      </details>
         <a class="stories" href="https://employeewellnesshub.app/login" target="_blank" rel="noopener">
         <span class="lab">Your ID card lives here</span>
         <strong>The Employee Wellness Hub</strong>
@@ -557,7 +579,7 @@
     <div class="card">
       <h3>2. Is this preventive or diagnostic?</h3>
       <p>Ask the doctor to say which one it is, because the plan treats them differently: preventive is typically <b>$0</b>, diagnostic is not. It is a fair question and a good doctor will answer it without blinking.</p>
-      <p style="margin-bottom:0"><b>Advanced imaging &mdash; MRI, CT, PET and the like &mdash; needs approval first.</b> Have the office call the number on your ID card before the appointment is booked. That's the one rule at the top of this page.</p>
+      <p style="margin-bottom:0"><b>Advanced imaging &mdash; MRI, CT, PET and the like &mdash; needs approval first.</b> Have the office call the number on your ID card before the appointment is booked. It's the box at the top of this page.</p>
     </div>
   </div>
 </section>
