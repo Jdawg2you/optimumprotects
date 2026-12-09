@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Classic Triad plan &mdash; how to use it</title>
+<title>Your Triad plan &mdash; how to use it</title>
 <meta name="description" content="How to use your Classic Triad health plan: getting care approved before it is booked, the Cigna PPO network your card rides, TrueScripts prescriptions, your member portal, and who to call. From Jesse Stamm at Optimum.">
 <link rel="canonical" href="https://optimumprotects.com/triadcigna/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Optimum">
 <meta property="og:url" content="https://optimumprotects.com/triadcigna/">
-<meta property="og:title" content="Your Classic Triad plan &mdash; how to use it">
+<meta property="og:title" content="Your Triad plan &mdash; how to use it">
 <meta property="og:description" content="Getting care approved, your network, prescriptions, dental, and who to call.">
 <meta property="og:image" content="https://optimumprotects.com/triadcigna/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -320,8 +320,8 @@
     <div class="hero">
       <div>
         <div class="kicker">Your client resource page</div>
-        <h1>Welcome. Here's how to use your Classic Triad plan.</h1>
-        <p>Your plan is <b>Classic Triad</b>, a self-insured group health plan that runs through your own business. The <b>Cigna</b> logo on your card is the <b>network</b> &mdash; the list of doctors and hospitals the plan uses. This page is everything you need to actually use the coverage: the one step that keeps a big bill off you, where your prescriptions go, and who to call. Bookmark it.</p>
+        <h1>Welcome. Here's how to use your <span data-plan="classic">Classic Triad</span><span data-plan="medplus" hidden>Triad MedPlus</span> plan.</h1>
+        <p><span data-plan="classic">Your plan is <b>Classic Triad</b>, a self-insured group health plan</span><span data-plan="medplus" hidden>Your plan is <b>Triad MedPlus</b>: the <b>Triad 7350 Value</b> &mdash; a self-insured group health plan &mdash; with <b>MedPlus</b> secondary insurance on top that brings your deductible down</span> that runs through your own business. The <b>Cigna</b> logo on your card is the <b>network</b> &mdash; the list of doctors and hospitals the plan uses. This page is everything you need to actually use the coverage: the one step that keeps a big bill off you, where your prescriptions go, and who to call. Bookmark it.</p>
       </div>
       <div class="heroside">
       <details class="onerule">
@@ -350,7 +350,7 @@
 <nav class="jump" aria-label="Sections">
   <div class="jumpwrap">
   <div class="wrap" id="jumpscroll">
-    <a href="#start">Start here</a><a href="#how">How it works</a><a href="#admin">Your portal</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#amaze">Virtual care</a><a href="#dental">Dental</a><a href="#extras">Extra coverage</a><a href="#call">Who to call</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
+    <a href="#plan">Your plan</a><a href="#start">Start here</a><a href="#how">How it works</a><a href="#admin">Your portal</a><a href="#doctor">Find a doctor</a><a href="#rx">Prescriptions</a><a href="#amaze">Virtual care</a><a href="#dental">Dental</a><a href="#extras">Extra coverage</a><a href="#call">Who to call</a><a href="#service">Customer service</a><a href="#more">Life &amp; retirement</a><a href="#jesse">Reach Jesse</a>
   </div>
   <div class="jumphint" id="jumphint" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></div>
   </div>
@@ -363,6 +363,23 @@
   <button class="btn" id="a2hs">Add to home screen</button>
 </div>
 
+<section id="plan" class="tint" style="padding-bottom:1.4rem">
+  <div class="kicker">First, which plan</div>
+  <h2>Which Triad plan do you have?</h2>
+  <p class="lead">Pick it once and this page remembers &mdash; everything below changes to match.</p>
+  <div class="dtoggle" id="plantoggle" role="tablist" aria-label="Which Triad plan you have">
+    <button role="tab" id="pt-classic" aria-controls="pp-classic" aria-selected="true" type="button">Classic Triad</button>
+    <button role="tab" id="pt-medplus" aria-controls="pp-medplus" aria-selected="false" type="button">Triad MedPlus</button>
+  </div>
+  <div class="dhint">Not sure? If you were given <b>two</b> ID cards &mdash; a Triad card and a MedPlus card &mdash; you have Triad MedPlus. Or <a href="sms:+14438951832?body=Hi%20Jesse%2C%20which%20Triad%20plan%20am%20I%20on%3F">text me</a> and I'll check your application.</div>
+  <div class="dpanel" id="pp-classic" role="tabpanel" aria-labelledby="pt-classic">
+    <p style="margin:0;color:var(--muted)">You're seeing <b>Classic Triad</b> &mdash; one plan, one ID card. Your deductible, copays and out-of-pocket maximum depend on the plan level on your card.</p>
+  </div>
+  <div class="dpanel" id="pp-medplus" role="tabpanel" aria-labelledby="pt-medplus" hidden>
+    <p style="margin:0;color:var(--muted)">You're seeing <b>Triad MedPlus</b> &mdash; two plans working together, two ID cards. The Triad 7350 Value is your main plan; MedPlus brings your deductible down to the <b>$1,000, $1,500, $2,500 or $3,500</b> you chose.</p>
+  </div>
+</section>
+
 <section id="start">
   <div class="kicker">Start here</div>
   <h2>Start here &mdash; four things this week.</h2>
@@ -370,7 +387,7 @@
   <ol class="steps" id="steps">
     <li class="step" data-key="card">
       <button class="box" aria-label="Mark done"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></button>
-      <div><h3>Photograph your ID card, front and back</h3><p>Keep it in your phone where you can find it in a waiting room. Every number that matters is on it: approvals, member services, and the code a doctor's office needs to bill. <b>Your card is always the authority</b> &mdash; over this page, and over anything you remember being told.</p></div>
+      <div><h3><span data-plan="classic">Photograph your ID card, front and back</span><span data-plan="medplus" hidden>Photograph both ID cards, front and back</span></h3><p><span data-plan="medplus" hidden>You have two: your <b>Triad</b> card and your <b>MedPlus</b> card. Show both at every visit &mdash; a claim only reaches MedPlus if the office knows it exists. </span>Keep <span data-plan="classic">it</span><span data-plan="medplus" hidden>them</span> in your phone where you can find it in a waiting room. Every number that matters is on it: approvals, member services, and the code a doctor's office needs to bill. <b>Your card is always the authority</b> &mdash; over this page, and over anything you remember being told.</p></div>
       <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20I%20can%27t%20find%20my%20Triad%20ID%20card.">Can't find it?</a>
     </li>
     <li class="step" data-key="precert">
@@ -403,13 +420,40 @@
     <div>
       <p><strong>The plan year is the calendar year, always.</strong> Your deductible resets on <b>1 January</b> no matter when your coverage started. If you came on in October, you get three months, then it starts over. Worth knowing before you schedule anything elective in December.</p>
       <p><strong>Pre-existing conditions are covered from day one.</strong> Once underwriting approved you, the plan accepted that risk. There is no separate waiting period for a condition you already had.</p>
-      <details class="expand">
+      <details class="expand" data-plan="classic">
         <summary>Your plan's benefit summary &mdash; where to find your own numbers</summary>
         <p>This page is written around the <b>Triad 7350 Value</b>, which is the plan most of my clients are on. If you are on a different Classic Triad level &mdash; one of the HSA plans, or another Major Medical level &mdash; <b>everything on this page still applies to you</b>: same network, same approval rule, same pharmacy benefit, same January reset, same administrator.</p>
         <p>What differs is the plan levels themselves: your deductible, your out-of-pocket maximum and your copay amounts. Open the summary that matches the plan name on your ID card.</p>
         <p>Your own benefit summary is in your <a href="#admin">member portal</a>, alongside your ID card &mdash; download it in your first week so you know your numbers before you need them.</p>
         <p class="dhint" style="margin:.7rem 0 0">Can't find it, or not sure which plan you're on? <a href="sms:+14438951832?body=Hi%20Jesse%2C%20can%20you%20send%20me%20my%20Triad%20benefit%20summary%3F">Text me</a> and I'll send you the summary for your exact plan the same day.</p>
       </details>
+    </div>
+  </div>
+  <div data-plan="medplus" hidden style="margin-top:1.6rem">
+    <div class="grid2">
+      <div class="card">
+        <h3>Your two plans, working together</h3>
+        <p><b>Triad 7350 Value</b> is your main plan. On its own it has a <b>$7,350</b> deductible, which is also its out-of-pocket maximum &mdash; and once that's reached, it pays <b>100%</b>.</p>
+        <p><b>MedPlus</b> is a second policy, from <b>HCC Life Insurance Company</b>, that sits underneath it. You pay <b>your MedPlus deductible</b> &mdash; $1,000, $1,500, $2,500 or $3,500, whichever you chose &mdash; and then MedPlus pays <b>100%</b> of the rest of the deductible-based bills Triad approves, up to that $7,350. <b>No 20% coinsurance in between.</b></p>
+        <p>Your copays don't change: <b>$50</b> primary care, <b>$100</b> specialist, <b>$100</b> urgent care, <b>$20</b> chiropractor, <b>$50</b> mental health.</p>
+      </div>
+      <div class="card">
+        <h3>What that looks like on a real bill</h3>
+        <p>Say you chose the $1,500 MedPlus deductible and have <b>$20,000</b> of hospital bills. Triad works it against the $7,350. You pay <b>$1,500</b>; MedPlus pays the next <b>$5,850</b>; Triad pays everything after that.</p>
+        <ul>
+          <li><b>If Triad approves it, MedPlus covers it.</b> If Triad doesn't allow a charge, MedPlus won't either &mdash; which is why the approval step at the top of this page still matters</li>
+          <li><b>Family coverage:</b> the MedPlus deductible doubles, but no one person ever has to meet more than the individual amount</li>
+          <li>Same <b>Cigna PPO</b> network &mdash; MedPlus doesn't change your doctors</li>
+          <li>Both plans run on the calendar year and reset together on <b>1 January</b>. MedPlus can't be added or changed mid-year &mdash; only at renewal</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rule">
+      <strong>How a claim gets to MedPlus.</strong> Show both cards. The office bills <b>Triad first</b>; Triad processes it and sends an <b>EOB</b> (explanation of benefits). The office then forwards that EOB and the claim to <b>MedPlus</b>, and MedPlus pays its share. If the office doesn't forward it, you can send the EOB to MedPlus yourself &mdash; or send it to me and I'll get it where it needs to go.
+      <div class="btns" style="display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem">
+        <a class="btn" href="plans/triad-medplus-2027.pdf" target="_blank" rel="noopener">Your MedPlus plan outline</a>
+        <a class="btn ghost" href="sms:+14438951832?body=Hi%20Jesse%2C%20I%20have%20a%20MedPlus%20claim%20question.">Text me about a claim</a>
+      </div>
     </div>
   </div>
   <p style="margin-top:1.5rem;color:var(--muted);font-size:.95rem"><b>A note on maternity:</b> it is covered for a spouse on the plan, but not for a child dependent. If that is relevant to your household, talk to me now rather than later.</p>
@@ -429,7 +473,7 @@
     <div class="card">
       <h3>The first things to do in there</h3>
       <ul>
-        <li><b>Save your digital ID card to your phone.</b> Every number that matters is on it &mdash; approvals, member services, and what a doctor's office needs in order to bill</li>
+        <li><b>Save your digital ID card to your phone.</b><span data-plan="medplus" hidden> This is your Triad card; keep your MedPlus card alongside it.</span> Every number that matters is on it &mdash; approvals, member services, and what a doctor's office needs in order to bill</li>
         <li>Download your <b>benefit summary</b>, so you know your own deductible and copays</li>
         <li>Check your <b>dependents</b> are all listed correctly, before anyone needs care</li>
       </ul>
@@ -488,7 +532,8 @@
       <h3>The one that catches people out</h3>
       <p><b>Manufacturer copay coupons stop working once this plan is in force.</b></p>
       <p>Those coupons are designed for people whose plan doesn't cover the drug. Once you have coverage, the coupon has nothing to do. If you have been using one, assume it will not work at your next refill and call TrueScripts <em>before</em> you go to collect it.</p>
-      <p>On the 7350 Value, what you pay for drugs counts toward your deductible &mdash; and once the deductible is met, the plan stops charging copays altogether.</p>
+      <p data-plan="medplus" hidden>MedPlus doesn't change your prescriptions. They run on the Triad 7350 Value's tiers: <b>$15</b> generic, <b>$65</b> brand, <b>$100</b> non-preferred brand, <b>50%</b> specialty.</p>
+      <p data-plan="classic">On the 7350 Value, what you pay for drugs counts toward your deductible &mdash; and once the deductible is met, the plan stops charging copays altogether.</p>
     </div>
   </div>
 </section>
@@ -891,7 +936,7 @@
   function wake(el){ if(!el) return; if(el.classList) el.classList.add('in');
     var r=el.querySelectorAll?el.querySelectorAll('.reveal'):[]; for(var i=0;i<r.length;i++) r[i].classList.add('in'); }
   (function(){
-    var tabs=[].slice.call(document.querySelectorAll('.dtoggle [role=tab]'));
+    var tabs=[].slice.call(document.querySelectorAll('#dental .dtoggle [role=tab]'));
     if(!tabs.length) return;
     var KEY='op-dental-choice';
     function apply(id,save){
@@ -910,6 +955,37 @@
     }
     var saved=null; try{ saved=localStorage.getItem(KEY); }catch(err){}
     apply(saved==='hum'?'dt-hum':'dt-ml',false);
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){ apply(t.id,true); });
+      t.addEventListener('keydown',function(e){
+        var d = e.key==='ArrowRight'?1 : e.key==='ArrowLeft'?-1 : 0;
+        if(!d) return; e.preventDefault();
+        var n=tabs[(i+d+tabs.length)%tabs.length]; n.focus(); apply(n.id,true);
+      });
+    });
+  })();
+
+  // --- which Triad plan: Classic or MedPlus, remembered on this device ---
+  (function(){
+    var tabs=[].slice.call(document.querySelectorAll('#plantoggle [role=tab]'));
+    if(!tabs.length) return;
+    var KEY='op-triad-plan';
+    function apply(id,save){
+      tabs.forEach(function(t){
+        var on=(t.id===id);
+        t.setAttribute('aria-selected',on?'true':'false');
+        t.tabIndex = on?0:-1;
+        var p=document.getElementById(t.getAttribute('aria-controls'));
+        if(p){ p.hidden=!on; if(on) wake(p); }
+      });
+      var key=(id==='pt-medplus')?'medplus':'classic';
+      [].forEach.call(document.querySelectorAll('[data-plan]'),function(e){
+        var on=(e.getAttribute('data-plan')===key); e.hidden=!on; if(on) wake(e);
+      });
+      if(save){ try{ localStorage.setItem(KEY,key); }catch(err){} }
+    }
+    var saved=null; try{ saved=localStorage.getItem(KEY); }catch(err){}
+    apply(saved==='medplus'?'pt-medplus':'pt-classic',false);
     tabs.forEach(function(t,i){
       t.addEventListener('click',function(){ apply(t.id,true); });
       t.addEventListener('keydown',function(e){
