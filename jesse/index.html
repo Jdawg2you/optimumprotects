@@ -85,6 +85,20 @@
   .promise p + p{margin-top:11px}
   .promise b{font-weight:650;color:#1F3320}
 
+  /* client toggle */
+  .tog{margin-top:18px}
+  .tog .q{font-size:13.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+          color:var(--gold-deep);margin-bottom:9px}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--cream);
+       border:1.5px solid #E6DFD0;border-radius:13px;padding:5px}
+  .seg button{appearance:none;border:none;background:transparent;cursor:pointer;
+       font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--gray);
+       padding:11px 8px;border-radius:9px;transition:background .15s ease,color .15s ease;
+       min-height:44px;line-height:1.25}
+  .seg button[aria-pressed="true"]{background:var(--sage-deep);color:#fff;
+       box-shadow:0 3px 10px rgba(47,74,44,.22)}
+  .tog .hint{font-size:13.5px;color:var(--gray);margin-top:9px;text-align:center;line-height:1.5}
+
   /* review */
   .rev{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;
        margin-top:16px;background:var(--white);border-radius:14px;padding:15px 18px;
@@ -133,9 +147,18 @@
       <a class="btn primary" href="tel:+14437752900">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         Call (443) 775-2900</a>
-      <a class="btn gold" href="https://api.leadconnectorhq.com/widget/bookings/insurance-initial-consultation1-jessestamm" target="_blank" rel="noopener">
+      <div class="tog">
+        <div class="q">Are you already a client?</div>
+        <div class="seg" role="group" aria-label="Are you already a client of Optimum?">
+          <button type="button" id="segNew" aria-pressed="true">No, not yet</button>
+          <button type="button" id="segClient" aria-pressed="false">Yes, I'm a client</button>
+        </div>
+        <p class="hint" id="segHint">A 30-minute call to understand your situation. No presentation, no decisions.</p>
+      </div>
+
+      <a class="btn gold" id="bookBtn" href="https://api.leadconnectorhq.com/widget/bookings/insurance-initial-consultation1-jessestamm" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-        Book a 30-minute call</a>
+        <span id="bookLbl">Book a 30-minute call</span></a>
       <div class="two">
         <a class="btn ghost" href="sms:+14437752900">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
@@ -202,6 +225,31 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var BOOK={
+    New:{url:'https://api.leadconnectorhq.com/widget/bookings/insurance-initial-consultation1-jessestamm',
+         label:'Book a 30-minute call',
+         hint:'A 30-minute call to understand your situation. No presentation, no decisions.'},
+    Client:{url:'https://api.leadconnectorhq.com/widget/bookings/insurancepostenrollment-jessestamm',
+         label:'Book my benefits review',
+         hint:'A 30-minute walkthrough of how your plan actually works \u2014 what to do, who to call, what is covered.'}
+  };
+  var bNew=document.getElementById('segNew'), bCli=document.getElementById('segClient'),
+      btn=document.getElementById('bookBtn'), lbl=document.getElementById('bookLbl'),
+      hint=document.getElementById('segHint');
+  if(!bNew||!bCli||!btn||!lbl||!hint) return;
+  function pick(which){
+    var c=BOOK[which];
+    btn.href=c.url; lbl.textContent=c.label; hint.textContent=c.hint;
+    bNew.setAttribute('aria-pressed', which==='New');
+    bCli.setAttribute('aria-pressed', which==='Client');
+  }
+  bNew.addEventListener('click',function(){pick('New');});
+  bCli.addEventListener('click',function(){pick('Client');});
+  pick('New');
+})();
+</script>
 <script src="../leadform.js"></script>
 <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 </body>
