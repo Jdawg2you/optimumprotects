@@ -34,6 +34,14 @@
  *   /veterans/                vet lead                    CREATE
  *   /truckers/                trucker lead                CREATE
  *   / (homepage, general)     general lead                CREATE
+ *   /jesse/ (business card)   general lead                EXISTS
+ *
+ * The card deliberately uses 'general lead', not a referral tag. That page
+ * is indexed and anyone can find it, so it cannot know a visitor was
+ * referred by a client rather than arriving from search. lead_type is the
+ * product line, and the card covers health, life and retirement alike, so
+ * 'general' is the honest answer. Where they came FROM is recorded
+ * separately and factually, in lead_source = 'OP Card'.
  *
  * Because /health carries the tag Bundle Village's health automations already
  * listen for, the website feeds those workflows with no new workflow built.
