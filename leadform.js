@@ -44,6 +44,15 @@
 (function () {
   'use strict';
 
+  // Which Optimum property the lead came from. Defaults to the website;
+  // a page can override it with data-lead-source. Verified 2026-12-22
+  // against the sub-account: contact.lead_source exists as a TEXT field
+  // (id ivs6p5MtUNobJpmdGeKo), alongside lead_type and source_page.
+  //
+  //   property                  data-lead-source
+  //   ------------------------  ----------------
+  //   optimumprotects.com       OP Site          (default, every page)
+  //   /jesse/ business card     OP Card
   var LEAD_SOURCE = 'OP Site';
 
   var PASSTHROUGH = [
@@ -61,7 +70,7 @@
 
     var q = url.searchParams;
 
-    q.set('lead_source', LEAD_SOURCE);
+    q.set('lead_source', frame.getAttribute('data-lead-source') || LEAD_SOURCE);
 
     // Which page this is. Set per page in the markup; falls back to General
     // so a form dropped on a new page is never silently untagged.
